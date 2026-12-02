@@ -20290,19 +20290,19 @@ Measurement unit: I2C_SCLK \\</description>
         <value>40</value>
       </interrupt>
       <interrupt>
-        <name>TG0_T0</name>
+        <name>TG0_T0_LEVEL</name>
         <value>41</value>
       </interrupt>
       <interrupt>
-        <name>TG0_WDT</name>
+        <name>TG0_WDT_LEVEL</name>
         <value>42</value>
       </interrupt>
       <interrupt>
-        <name>TG1_T0</name>
+        <name>TG1_T0_LEVEL</name>
         <value>43</value>
       </interrupt>
       <interrupt>
-        <name>TG1_WDT</name>
+        <name>TG1_WDT_LEVEL</name>
         <value>44</value>
       </interrupt>
       <interrupt>
@@ -53058,6 +53058,7 @@ Can be configured in CONF state.</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
           </fields>
         </register>

@@ -16407,7 +16407,7 @@ level.</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>CAM_CONV_BYPASS</name>
+              <name>CAM_CONV_ENABLE</name>
               <description>0: Bypass converter. 1: Enable converter.</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -16478,7 +16478,7 @@ level.</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>LCD_CONV_BYPASS</name>
+              <name>LCD_CONV_ENABLE</name>
               <description>0: Bypass converter. 1: Enable converter.</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>

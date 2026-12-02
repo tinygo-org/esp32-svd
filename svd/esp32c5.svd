@@ -1391,12 +1391,6 @@ Only valid for DMA-AES operation.</description>
                 <bitWidth>2</bitWidth>
                 <access>read-write</access>
               </field>
-              <field>
-                <name>IN_DATA_BURST_EN</name>
-                <description>Configures whether or not to enable INCR burst transfer for RX channel %s</description>
-                <bitOffset>3</bitOffset>
-                <bitWidth>1</bitWidth>
-              </field>
             </fields>
           </register>
           <register>
@@ -1736,12 +1730,6 @@ Only valid for DMA-AES operation.</description>
                 <bitOffset>8</bitOffset>
                 <bitWidth>2</bitWidth>
                 <access>read-write</access>
-              </field>
-              <field>
-                <name>OUT_DATA_BURST_EN</name>
-                <description>Configures whether or not to enable INCR burst transfer for TX channel %s</description>
-                <bitOffset>5</bitOffset>
-                <bitWidth>1</bitWidth>
               </field>
             </fields>
           </register>
