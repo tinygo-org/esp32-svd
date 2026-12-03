@@ -2151,7 +2151,7 @@
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-3</dimIndex>
-          <name>CPU_INTR_FROM_CPU%s</name>
+          <name>CPU_INTR_FROM_CPU[%s]</name>
           <addressOffset>0xDC</addressOffset>
           <size>0x20</size>
           <fields>
@@ -8399,7 +8399,7 @@
           <dim>40</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-39</dimIndex>
-          <name>PIN%s</name>
+          <name>PIN[%s]</name>
           <addressOffset>0x88</addressOffset>
           <size>0x20</size>
           <fields>
@@ -8488,7 +8488,7 @@
           <dim>256</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-255</dimIndex>
-          <name>FUNC%s_IN_SEL_CFG</name>
+          <name>FUNC_IN_SEL_CFG[%s]</name>
           <addressOffset>0x130</addressOffset>
           <size>0x20</size>
           <fields>
@@ -8519,7 +8519,7 @@
           <dim>40</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-39</dimIndex>
-          <name>FUNC%s_OUT_SEL_CFG</name>
+          <name>FUNC_OUT_SEL_CFG[%s]</name>
           <addressOffset>0x530</addressOffset>
           <size>0x20</size>
           <fields>
@@ -34077,7 +34077,7 @@ IDINTEN[4]: DU Interrupt.</description>
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <addressOffset>0x80</addressOffset>
           <size>0x20</size>
           <fields>
