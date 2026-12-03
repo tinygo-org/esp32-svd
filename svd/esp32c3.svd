@@ -12278,7 +12278,7 @@
           <dimIncrement>0x40</dimIncrement>
           <dimIndex>0-1</dimIndex>
           <name>FILTER_BANK%s</name>
-          <description> Filter banks for frame reception. Bank zero is for the BSSID and bank one for the RA. Each filter bank has registers for four interfaces. </description>
+          <description>Filter banks for frame reception. Bank zero is for the BSSID and bank one for the RA. Each filter bank has registers for four interfaces.</description>
           <addressOffset>0x0</addressOffset>
           <register>
             <dim>4</dim>
@@ -13213,7 +13213,7 @@
         <register>
           <dim>62</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CORE_0_INTR_MAP%s</name>
+          <name>CORE_0_INTR_MAP[%s]</name>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
           <access>read-write</access>

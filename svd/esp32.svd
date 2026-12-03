@@ -2198,7 +2198,7 @@
         <register>
           <dim>69</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CORE_0_INTR_MAP%s</name>
+          <name>CORE_0_INTR_MAP[%s]</name>
           <addressOffset>0x104</addressOffset>
           <size>0x20</size>
           <access>read-write</access>
@@ -2214,7 +2214,7 @@
         <register>
           <dim>69</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CORE_1_INTR_MAP%s</name>
+          <name>CORE_1_INTR_MAP[%s]</name>
           <addressOffset>0x218</addressOffset>
           <size>0x20</size>
           <access>read-write</access>
@@ -38637,7 +38637,7 @@ IDINTEN[4]: DU Interrupt.</description>
           <dimIncrement>0x40</dimIncrement>
           <dimIndex>0-1</dimIndex>
           <name>FILTER_BANK%s</name>
-          <description> Filter banks for frame reception. Bank zero is for the BSSID and bank one for the RA. Each filter bank has registers for two interfaces. </description>
+          <description>Filter banks for frame reception. Bank zero is for the BSSID and bank one for the RA. Each filter bank has registers for two interfaces.</description>
           <addressOffset>0x0</addressOffset>
           <register>
             <dim>4</dim>

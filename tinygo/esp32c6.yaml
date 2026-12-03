@@ -19,3 +19,9 @@ LP_I2C_ANA_MST:
         I2C_MAT_CLK_EN:
           bitOffset: 28
           bitWidth: 1
+
+# Make the interrupt map registers an array indexed by interrupt source.
+INTERRUPT_CORE0:
+  _modify:
+    CORE_0_INTR_MAP%s:
+      name: CORE_0_INTR_MAP[%s]

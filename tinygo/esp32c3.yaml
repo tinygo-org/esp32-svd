@@ -1,0 +1,7 @@
+_svd: ../svd/esp32c3.svd
+
+# Make the interrupt map registers an array indexed by interrupt source.
+INTERRUPT_CORE0:
+  _modify:
+    CORE_0_INTR_MAP%s:
+      name: CORE_0_INTR_MAP[%s]

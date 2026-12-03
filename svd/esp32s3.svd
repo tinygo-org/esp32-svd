@@ -15718,7 +15718,7 @@ level.</description>
         <register>
           <dim>99</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CORE_0_INTR_MAP%s</name>
+          <name>CORE_0_INTR_MAP[%s]</name>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
           <access>read-write</access>
@@ -15809,7 +15809,7 @@ level.</description>
         <register>
           <dim>99</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CORE_1_INTR_MAP%s</name>
+          <name>CORE_1_INTR_MAP[%s]</name>
           <addressOffset>0x800</addressOffset>
           <size>0x20</size>
           <access>read-write</access>
