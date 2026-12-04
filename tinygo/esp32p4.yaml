@@ -36,3 +36,43 @@ SPI2:
   _modify:
     W%s:
       name: W[%s]
+# svdtools collects a cluster from names with one wildcard,
+# so number the six EXT_LDO register pairs in address order first.
+PMU:
+  EXT_LDO?:
+    _strip: [_0P1A_, _0P2A_, _0P3A_]
+    _strip_end: [_0, _1]
+  EXT_LDO?_ANA:
+    _strip: [ANA_0P1A_, ANA_0P2A_, ANA_0P3A_]
+    _strip_end: [_0, _1]
+  _modify:
+    EXT_LDO_P0_0P1A:
+      name: EXT_LDO0
+    EXT_LDO_P0_0P1A_ANA:
+      name: EXT_LDO0_ANA
+    EXT_LDO_P0_0P2A:
+      name: EXT_LDO1
+    EXT_LDO_P0_0P2A_ANA:
+      name: EXT_LDO1_ANA
+    EXT_LDO_P0_0P3A:
+      name: EXT_LDO2
+    EXT_LDO_P0_0P3A_ANA:
+      name: EXT_LDO2_ANA
+    EXT_LDO_P1_0P1A:
+      name: EXT_LDO3
+    EXT_LDO_P1_0P1A_ANA:
+      name: EXT_LDO3_ANA
+    EXT_LDO_P1_0P2A:
+      name: EXT_LDO4
+    EXT_LDO_P1_0P2A_ANA:
+      name: EXT_LDO4_ANA
+    EXT_LDO_P1_0P3A:
+      name: EXT_LDO5
+    EXT_LDO_P1_0P3A_ANA:
+      name: EXT_LDO5_ANA
+  _cluster:
+    EXT_LDO[%s]:
+      EXT_LDO?:
+        name: MAIN
+      EXT_LDO?_ANA:
+        name: ANA
