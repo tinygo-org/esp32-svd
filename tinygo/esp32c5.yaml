@@ -1,0 +1,31 @@
+_svd: ../svd/esp32c5.svd
+
+# Make the register lists that TinyGo indexes by number arrays.
+INTERRUPT_CORE0:
+  _modify:
+    CORE_0_INTR_MAP%s:
+      name: CORE_0_INTR_MAP[%s]
+GPIO:
+  _modify:
+    FUNC%s_IN_SEL_CFG:
+      name: FUNC_IN_SEL_CFG[%s]
+    FUNC%s_OUT_SEL_CFG:
+      name: FUNC_OUT_SEL_CFG[%s]
+    PIN%s:
+      name: PIN[%s]
+INTPRI:
+  _modify:
+    CPU_INTR_FROM_CPU%s:
+      name: CPU_INTR_FROM_CPU[%s]
+IO_MUX:
+  _modify:
+    GPIO%s:
+      name: GPIO[%s]
+SPI1:
+  _modify:
+    W%s:
+      name: W[%s]
+SPI2:
+  _modify:
+    W%s:
+      name: W[%s]

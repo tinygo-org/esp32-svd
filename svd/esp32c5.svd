@@ -10022,7 +10022,7 @@ The interrupt could be rising edge interrupt, falling edge interrupt, level sens
         <register>
           <dim>29</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>PIN%s</name>
+          <name>PIN[%s]</name>
           <description>GPIO%s configuration register</description>
           <addressOffset>0xD4</addressOffset>
           <size>0x20</size>
@@ -10404,7 +10404,7 @@ This function only wakes up the CPU from Light-sleep. \\</description>
         <register>
           <dim>116</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>FUNC%s_IN_SEL_CFG</name>
+          <name>FUNC_IN_SEL_CFG[%s]</name>
           <description>Configuration register for input signal %s</description>
           <addressOffset>0x2D4</addressOffset>
           <size>0x20</size>
@@ -10448,7 +10448,7 @@ Or\\
         <register>
           <dim>29</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>FUNC%s_OUT_SEL_CFG</name>
+          <name>FUNC_OUT_SEL_CFG[%s]</name>
           <description>Configuration register for GPIO%s output</description>
           <addressOffset>0xAD4</addressOffset>
           <size>0x20</size>
@@ -19025,7 +19025,7 @@ Measurement unit: i2c_sclk \\</description>
         <register>
           <dim>84</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CORE_0_INTR_MAP%s</name>
+          <name>CORE_0_INTR_MAP[%s]</name>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
           <access>read-write</access>
@@ -19089,7 +19089,7 @@ Measurement unit: i2c_sclk \\</description>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-3</dimIndex>
-          <name>CPU_INTR_FROM_CPU%s</name>
+          <name>CPU_INTR_FROM_CPU[%s]</name>
           <description>CPU_INTR_FROM_CPU_%s mapping register</description>
           <addressOffset>0x90</addressOffset>
           <size>0x20</size>
@@ -21341,7 +21341,7 @@ Measurement unit: i2c_sclk \\</description>
         <register>
           <dim>29</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>GPIO%s</name>
+          <name>GPIO[%s]</name>
           <description>IO MUX configuration register for GPIO%s</description>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
@@ -24646,8 +24646,7 @@ bit1: 1 represents space_exception  \\</description>
               <name>REGION_FILTER_EN</name>
               <description>Configure bit $n (0-7) to enable region $n (0-7).
 0: Disable
-1: Enable
-</description>
+1: Enable</description>
               <bitOffset>0</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-write</access>
@@ -24733,8 +24732,7 @@ bit1: 1 represents space_exception  \\</description>
 (LP_APM_REGION0_ADDR_START_REG, LP_APM_REGION0_ADDR_END_REG and
 LP_APM_REGION0_ATTR_REG).
 0: Do not lock
-1: Lock
-</description>
+1: Lock</description>
                 <bitOffset>11</bitOffset>
                 <bitWidth>1</bitWidth>
                 <access>read-write</access>
@@ -24777,8 +24775,7 @@ LP_APM_REGION0_ATTR_REG).
                 <name>EXCEPTION_STATUS</name>
                 <description>Represents exception status.
 bit0: 1 represents permission restrictions
-bit1: 1 represents address out of bounds
-</description>
+bit1: 1 represents address out of bounds</description>
                 <bitOffset>0</bitOffset>
                 <bitWidth>2</bitWidth>
                 <access>read-only</access>
@@ -24858,8 +24855,7 @@ bit1: 1 represents address out of bounds
               <name>M%s_APM</name>
               <description>Configures to enable LP_APM_CTRL M%s interrupt.
 0: Disable
-1: Enable
-</description>
+1: Enable</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -24876,8 +24872,7 @@ bit1: 1 represents address out of bounds
               <name>CLK_EN</name>
               <description>Configures whether to keep the clock always on.
 0: Enable automatic clock gating
-1: Keep the clock always on
-</description>
+1: Keep the clock always on</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
@@ -25616,7 +25611,6 @@ The interrupt here can be rising-edge triggered, falling-edge triggered, any edg
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
           <name>PIN%s</name>
-          <description></description>
           <addressOffset>0x30</addressOffset>
           <size>0x20</size>
           <fields>
@@ -55997,7 +55991,7 @@ This option should be used together with RSA_SEARCH_POS_REG.</description>
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <description>SPI1 memory data buffer%s</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -58582,7 +58576,7 @@ dma_tx_afifo is used to send data out in DMA-controlled slave transfer.</descrip
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <description>SPI CPU-controlled buffer%s</description>
           <addressOffset>0x98</addressOffset>
           <size>0x20</size>
