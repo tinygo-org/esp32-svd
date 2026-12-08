@@ -1,7 +1,6 @@
 _svd: ../svd/esp32p4.svd
 
-# Make the register lists that TinyGo indexes by number arrays.
-# FUNC%s_IN_SEL_CFG starts at FUNC1, so it stays a list.
+# Make the interrupt map registers an array indexed by interrupt source.
 INTERRUPT_CORE0:
   _modify:
     CORE_0_INTR_MAP%s:
@@ -10,69 +9,3 @@ INTERRUPT_CORE1:
   _modify:
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
-GPIO:
-  _modify:
-    FUNC%s_OUT_SEL_CFG:
-      name: FUNC_OUT_SEL_CFG[%s]
-    PIN%s:
-      name: PIN[%s]
-HP_SYS:
-  _modify:
-    CPU_INTR_FROM_CPU%s:
-      name: CPU_INTR_FROM_CPU[%s]
-IO_MUX:
-  _modify:
-    GPIO%s:
-      name: GPIO[%s]
-MEMSPI3:
-  _modify:
-    W%s:
-      name: W[%s]
-SPI1:
-  _modify:
-    W%s:
-      name: W[%s]
-SPI2:
-  _modify:
-    W%s:
-      name: W[%s]
-# svdtools collects a cluster from names with one wildcard,
-# so number the six EXT_LDO register pairs in address order first.
-PMU:
-  EXT_LDO?:
-    _strip: [_0P1A_, _0P2A_, _0P3A_]
-    _strip_end: [_0, _1]
-  EXT_LDO?_ANA:
-    _strip: [ANA_0P1A_, ANA_0P2A_, ANA_0P3A_]
-    _strip_end: [_0, _1]
-  _modify:
-    EXT_LDO_P0_0P1A:
-      name: EXT_LDO0
-    EXT_LDO_P0_0P1A_ANA:
-      name: EXT_LDO0_ANA
-    EXT_LDO_P0_0P2A:
-      name: EXT_LDO1
-    EXT_LDO_P0_0P2A_ANA:
-      name: EXT_LDO1_ANA
-    EXT_LDO_P0_0P3A:
-      name: EXT_LDO2
-    EXT_LDO_P0_0P3A_ANA:
-      name: EXT_LDO2_ANA
-    EXT_LDO_P1_0P1A:
-      name: EXT_LDO3
-    EXT_LDO_P1_0P1A_ANA:
-      name: EXT_LDO3_ANA
-    EXT_LDO_P1_0P2A:
-      name: EXT_LDO4
-    EXT_LDO_P1_0P2A_ANA:
-      name: EXT_LDO4_ANA
-    EXT_LDO_P1_0P3A:
-      name: EXT_LDO5
-    EXT_LDO_P1_0P3A_ANA:
-      name: EXT_LDO5_ANA
-  _cluster:
-    EXT_LDO[%s]:
-      EXT_LDO?:
-        name: MAIN
-      EXT_LDO?_ANA:
-        name: ANA

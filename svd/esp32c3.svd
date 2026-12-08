@@ -9000,7 +9000,7 @@
           <dim>26</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-25</dimIndex>
-          <name>PIN[%s]</name>
+          <name>PIN%s</name>
           <description>GPIO pin configuration register</description>
           <addressOffset>0x74</addressOffset>
           <size>0x20</size>
@@ -9075,7 +9075,7 @@
           <dim>128</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-127</dimIndex>
-          <name>FUNC_IN_SEL_CFG[%s]</name>
+          <name>FUNC%s_IN_SEL_CFG</name>
           <description>GPIO input function configuration register</description>
           <addressOffset>0x154</addressOffset>
           <size>0x20</size>
@@ -9107,7 +9107,7 @@
           <dim>26</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-25</dimIndex>
-          <name>FUNC_OUT_SEL_CFG[%s]</name>
+          <name>FUNC%s_OUT_SEL_CFG</name>
           <description>GPIO output function select register</description>
           <addressOffset>0x554</addressOffset>
           <size>0x20</size>
@@ -13324,7 +13324,7 @@
           <dim>32</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-31</dimIndex>
-          <name>CPU_INT_PRI[%s]</name>
+          <name>CPU_INT_PRI%s</name>
           <description>mac intr map register</description>
           <addressOffset>0x114</addressOffset>
           <size>0x20</size>
@@ -13407,7 +13407,7 @@
         <register>
           <dim>22</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>GPIO[%s]</name>
+          <name>GPIO%s</name>
           <description>IO MUX Configure Register for pad XTAL_32K_P</description>
           <addressOffset>0x4</addressOffset>
           <size>0x20</size>
@@ -22874,7 +22874,7 @@
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W[%s]</name>
+          <name>W%s</name>
           <description>SPI1 memory data buffer%s</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -24687,7 +24687,7 @@
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W[%s]</name>
+          <name>W%s</name>
           <description>SPI CPU-controlled buffer%s</description>
           <addressOffset>0x98</addressOffset>
           <size>0x20</size>
@@ -25657,7 +25657,7 @@
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-3</dimIndex>
-          <name>CPU_INTR_FROM_CPU[%s]</name>
+          <name>CPU_INTR_FROM_CPU%s</name>
           <description>interrupt generate register</description>
           <addressOffset>0x28</addressOffset>
           <size>0x20</size>

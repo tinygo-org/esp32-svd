@@ -1,23 +1,9 @@
 _svd: ../svd/esp32.svd
 
-# Make the register lists that TinyGo indexes by number arrays.
+# Make the interrupt map registers an array indexed by interrupt source.
 DPORT:
   _modify:
-    CPU_INTR_FROM_CPU%s:
-      name: CPU_INTR_FROM_CPU[%s]
     CORE_0_INTR_MAP%s:
       name: CORE_0_INTR_MAP[%s]
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
-GPIO:
-  _modify:
-    FUNC%s_IN_SEL_CFG:
-      name: FUNC_IN_SEL_CFG[%s]
-    FUNC%s_OUT_SEL_CFG:
-      name: FUNC_OUT_SEL_CFG[%s]
-    PIN%s:
-      name: PIN[%s]
-SPI0:
-  _modify:
-    W%s:
-      name: W[%s]
