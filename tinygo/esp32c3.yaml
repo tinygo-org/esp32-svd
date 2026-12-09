@@ -7,6 +7,10 @@ INTERRUPT_CORE0:
       name: CPU_INT_PRI[%s]
     CORE_0_INTR_MAP%s:
       name: CORE_0_INTR_MAP[%s]
+IO_MUX:
+  _modify:
+    GPIO%s:
+      name: GPIO[%s]
 SPI1:
   _modify:
     W%s:

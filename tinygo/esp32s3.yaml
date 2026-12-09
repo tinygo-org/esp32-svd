@@ -9,6 +9,10 @@ INTERRUPT_CORE1:
   _modify:
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
+IO_MUX:
+  _modify:
+    GPIO%s:
+      name: GPIO[%s]
 SPI1:
   _modify:
     W%s:

@@ -20953,7 +20953,7 @@ level.</description>
         <register>
           <dim>28</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>GPIO%s</name>
+          <name>GPIO[%s]</name>
           <description>IO MUX Configure Register for pad GPIO0</description>
           <addressOffset>0x4</addressOffset>
           <size>0x20</size>

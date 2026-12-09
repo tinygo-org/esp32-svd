@@ -11,6 +11,10 @@ INTPRI:
       name: CPU_INT_PRI[%s]
     CPU_INTR_FROM_CPU%s:
       name: CPU_INTR_FROM_CPU[%s]
+IO_MUX:
+  _modify:
+    GPIO%s:
+      name: GPIO[%s]
 SPI1:
   _modify:
     W%s:

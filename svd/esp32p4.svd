@@ -55385,7 +55385,7 @@ Measurement unit: i2c_sclk \\</description>
           <dim>55</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-54</dimIndex>
-          <name>GPIO%s</name>
+          <name>GPIO[%s]</name>
           <description>IO_MUX Control Register</description>
           <addressOffset>0x4</addressOffset>
           <size>0x20</size>

@@ -21341,7 +21341,7 @@ Measurement unit: i2c_sclk \\</description>
         <register>
           <dim>29</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>GPIO%s</name>
+          <name>GPIO[%s]</name>
           <description>IO MUX configuration register for GPIO%s</description>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
