@@ -11097,7 +11097,7 @@
           <dim>54</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-53</dimIndex>
-          <name>PIN%s</name>
+          <name>PIN[%s]</name>
           <description>GPIO pin configuration register</description>
           <addressOffset>0x74</addressOffset>
           <size>0x20</size>

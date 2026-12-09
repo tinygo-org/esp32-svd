@@ -9,6 +9,10 @@ INTERRUPT_CORE1:
   _modify:
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
+GPIO:
+  _modify:
+    PIN%s:
+      name: PIN[%s]
 HP_SYS:
   _modify:
     CPU_INTR_FROM_CPU%s:

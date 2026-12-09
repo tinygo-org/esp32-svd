@@ -14196,7 +14196,7 @@
         <register>
           <dim>32</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>PIN%s</name>
+          <name>PIN[%s]</name>
           <description>GPIO pin configuration register</description>
           <addressOffset>0x74</addressOffset>
           <size>0x20</size>

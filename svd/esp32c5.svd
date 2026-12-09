@@ -10022,7 +10022,7 @@ The interrupt could be rising edge interrupt, falling edge interrupt, level sens
         <register>
           <dim>29</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>PIN%s</name>
+          <name>PIN[%s]</name>
           <description>GPIO%s configuration register</description>
           <addressOffset>0xD4</addressOffset>
           <size>0x20</size>

@@ -9,6 +9,10 @@ DPORT:
       name: CORE_0_INTR_MAP[%s]
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
+GPIO:
+  _modify:
+    PIN%s:
+      name: PIN[%s]
 SPI0:
   _modify:
     W%s:

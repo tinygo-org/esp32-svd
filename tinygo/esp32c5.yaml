@@ -5,6 +5,10 @@ INTERRUPT_CORE0:
   _modify:
     CORE_0_INTR_MAP%s:
       name: CORE_0_INTR_MAP[%s]
+GPIO:
+  _modify:
+    PIN%s:
+      name: PIN[%s]
 INTPRI:
   _modify:
     CPU_INTR_FROM_CPU%s:
