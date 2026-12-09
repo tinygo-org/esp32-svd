@@ -9,6 +9,10 @@ INTERRUPT_CORE1:
   _modify:
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
+HP_SYS:
+  _modify:
+    CPU_INTR_FROM_CPU%s:
+      name: CPU_INTR_FROM_CPU[%s]
 MEMSPI3:
   _modify:
     W%s:

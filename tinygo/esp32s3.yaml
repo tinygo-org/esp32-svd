@@ -17,3 +17,7 @@ SPI2:
   _modify:
     W%s:
       name: W[%s]
+SYSTEM:
+  _modify:
+    CPU_INTR_FROM_CPU%s:
+      name: CPU_INTR_FROM_CPU[%s]

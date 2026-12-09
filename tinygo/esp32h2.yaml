@@ -9,6 +9,8 @@ INTPRI:
   _modify:
     CPU_INT_PRI%s:
       name: CPU_INT_PRI[%s]
+    CPU_INTR_FROM_CPU%s:
+      name: CPU_INTR_FROM_CPU[%s]
 SPI1:
   _modify:
     W%s:

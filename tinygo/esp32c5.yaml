@@ -1,6 +1,10 @@
 _svd: ../svd/esp32c5.svd
 
 # Make the register lists that TinyGo indexes by number arrays.
+INTPRI:
+  _modify:
+    CPU_INTR_FROM_CPU%s:
+      name: CPU_INTR_FROM_CPU[%s]
 SPI1:
   _modify:
     W%s:

@@ -3,6 +3,8 @@ _svd: ../svd/esp32.svd
 # Make the register lists that TinyGo indexes by number arrays.
 DPORT:
   _modify:
+    CPU_INTR_FROM_CPU%s:
+      name: CPU_INTR_FROM_CPU[%s]
     CORE_0_INTR_MAP%s:
       name: CORE_0_INTR_MAP[%s]
     CORE_1_INTR_MAP%s:
