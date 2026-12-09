@@ -25,6 +25,10 @@ INTERRUPT_CORE0:
   _modify:
     CORE_0_INTR_MAP%s:
       name: CORE_0_INTR_MAP[%s]
+INTPRI:
+  _modify:
+    CPU_INT_PRI%s:
+      name: CPU_INT_PRI[%s]
 SPI1:
   _modify:
     W%s:

@@ -20768,7 +20768,7 @@ level.</description>
           <dim>32</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-31</dimIndex>
-          <name>CPU_INT_PRI%s</name>
+          <name>CPU_INT_PRI[%s]</name>
           <description>register description</description>
           <addressOffset>0xC</addressOffset>
           <size>0x20</size>
