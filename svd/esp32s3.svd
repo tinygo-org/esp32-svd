@@ -11187,7 +11187,7 @@
           <dim>256</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-255</dimIndex>
-          <name>FUNC%s_IN_SEL_CFG</name>
+          <name>FUNC_IN_SEL_CFG[%s]</name>
           <description>GPIO input function configuration register</description>
           <addressOffset>0x154</addressOffset>
           <size>0x20</size>

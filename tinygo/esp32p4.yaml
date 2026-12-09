@@ -1,6 +1,7 @@
 _svd: ../svd/esp32p4.svd
 
 # Make the register lists that TinyGo indexes by number arrays.
+# FUNC%s_IN_SEL_CFG starts at FUNC1, so it stays a list.
 INTERRUPT_CORE0:
   _modify:
     CORE_0_INTR_MAP%s:

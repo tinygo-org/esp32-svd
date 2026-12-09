@@ -10404,7 +10404,7 @@ This function only wakes up the CPU from Light-sleep. \\</description>
         <register>
           <dim>116</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>FUNC%s_IN_SEL_CFG</name>
+          <name>FUNC_IN_SEL_CFG[%s]</name>
           <description>Configuration register for input signal %s</description>
           <addressOffset>0x2D4</addressOffset>
           <size>0x20</size>
