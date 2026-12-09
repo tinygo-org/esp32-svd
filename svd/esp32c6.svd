@@ -51288,7 +51288,7 @@ Any pulses with width less than this will be ignored when the filter is enabled.
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <description>SPI1 memory data buffer%s</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -54751,7 +54751,7 @@ Any pulses with width less than this will be ignored when the filter is enabled.
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <description>SPI CPU-controlled buffer%s</description>
           <addressOffset>0x98</addressOffset>
           <size>0x20</size>

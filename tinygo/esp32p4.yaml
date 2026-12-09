@@ -1,6 +1,6 @@
 _svd: ../svd/esp32p4.svd
 
-# Make the interrupt map registers an array indexed by interrupt source.
+# Make the register lists that TinyGo indexes by number arrays.
 INTERRUPT_CORE0:
   _modify:
     CORE_0_INTR_MAP%s:
@@ -9,3 +9,15 @@ INTERRUPT_CORE1:
   _modify:
     CORE_1_INTR_MAP%s:
       name: CORE_1_INTR_MAP[%s]
+MEMSPI3:
+  _modify:
+    W%s:
+      name: W[%s]
+SPI1:
+  _modify:
+    W%s:
+      name: W[%s]
+SPI2:
+  _modify:
+    W%s:
+      name: W[%s]

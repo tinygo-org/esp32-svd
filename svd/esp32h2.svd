@@ -42328,7 +42328,7 @@ This option should be used together with RSA_SEARCH_POS.</description>
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <description>SPI1 memory data buffer%s</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -45791,7 +45791,7 @@ This option should be used together with RSA_SEARCH_POS.</description>
           <dim>16</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-15</dimIndex>
-          <name>W%s</name>
+          <name>W[%s]</name>
           <description>SPI CPU-controlled buffer%s</description>
           <addressOffset>0x98</addressOffset>
           <size>0x20</size>
