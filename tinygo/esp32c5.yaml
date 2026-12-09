@@ -7,6 +7,8 @@ INTERRUPT_CORE0:
       name: CORE_0_INTR_MAP[%s]
 GPIO:
   _modify:
+    FUNC%s_OUT_SEL_CFG:
+      name: FUNC_OUT_SEL_CFG[%s]
     PIN%s:
       name: PIN[%s]
 INTPRI:

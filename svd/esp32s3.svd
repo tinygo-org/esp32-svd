@@ -11219,7 +11219,7 @@
           <dim>54</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-53</dimIndex>
-          <name>FUNC%s_OUT_SEL_CFG</name>
+          <name>FUNC_OUT_SEL_CFG[%s]</name>
           <description>GPIO output function select register</description>
           <addressOffset>0x554</addressOffset>
           <size>0x20</size>

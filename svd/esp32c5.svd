@@ -10448,7 +10448,7 @@ Or\\
         <register>
           <dim>29</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>FUNC%s_OUT_SEL_CFG</name>
+          <name>FUNC_OUT_SEL_CFG[%s]</name>
           <description>Configuration register for GPIO%s output</description>
           <addressOffset>0xAD4</addressOffset>
           <size>0x20</size>

@@ -8519,7 +8519,7 @@
           <dim>40</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-39</dimIndex>
-          <name>FUNC%s_OUT_SEL_CFG</name>
+          <name>FUNC_OUT_SEL_CFG[%s]</name>
           <addressOffset>0x530</addressOffset>
           <size>0x20</size>
           <fields>
