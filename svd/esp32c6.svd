@@ -283,7 +283,7 @@
         <register>
           <dim>32</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>MXINT%s_PRI</name>
+          <name>MXINT_PRI[%s]</name>
           <description>PLIC MX Interrupt %s Priority Register</description>
           <addressOffset>0x10</addressOffset>
           <size>0x20</size>
