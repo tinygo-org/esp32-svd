@@ -62326,7 +62326,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the numbers of 1~n codeword length sum from 1~16 of dc0 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62341,7 +62341,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write codeword corresponding huffman values of dc0 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62356,7 +62356,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the numbers of 1~n codeword length sum from 1~16 of ac0 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62371,7 +62371,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write codeword corresponding huffman values of ac0 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62386,7 +62386,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the numbers of 1~n codeword length sum from 1~16 of dc1 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62401,7 +62401,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write codeword corresponding huffman values of dc1 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62416,7 +62416,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the numbers of 1~n codeword length sum from 1~16 of ac1 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62431,7 +62431,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write codeword corresponding huffman values of ac1 table</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62446,7 +62446,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the minimum codeword of  code length from 1~16 of dc0 table. The codeword is left shifted to the MSB position of a 16bit word</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62461,7 +62461,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the minimum codeword of  code length from 1~16 of ac0 table. The codeword is left shifted to the MSB position of a 16bit word</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62476,7 +62476,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the minimum codeword of  code length from 1~16 of dc1 table. The codeword is left shifted to the MSB position of a 16bit word</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -62491,7 +62491,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>write the minimum codeword of  code length from 1~16 of ac1 table. The codeword is left shifted to the MSB position of a 16bit word</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
-              <access>read-only</access>
+              <access>write-only</access>
             </field>
           </fields>
         </register>
@@ -67771,10 +67771,10 @@ Measurement unit: i2c_sclk \\</description>
           <resetValue>0xFFFFFFFF</resetValue>
           <fields>
             <field>
-              <name>ANA_FIB_ENA</name>
-              <description>need_des</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
+              <name>BOD_RST</name>
+              <description>Clear this bit to control the brownout mode1 reset with BOD_MODE1_CNTL. While it is set, the reset keeps its analog default.</description>
+              <bitOffset>1</bitOffset>
+              <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
           </fields>

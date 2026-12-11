@@ -1634,10 +1634,24 @@ level.</description>
           <resetValue>0xFFFFFFFF</resetValue>
           <fields>
             <field>
-              <name>ANA_FIB_ENA</name>
-              <description>need_des</description>
+              <name>GLITCH_RST</name>
+              <description>Clear this bit to control the clock glitch reset with its software enable. While it is set, the reset keeps its analog default.</description>
               <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
+              <bitWidth>1</bitWidth>
+              <access>read-write</access>
+            </field>
+            <field>
+              <name>BOD_RST</name>
+              <description>Clear this bit to control the brownout mode1 reset with BOD_MODE1_CNTL. While it is set, the reset keeps its analog default.</description>
+              <bitOffset>1</bitOffset>
+              <bitWidth>1</bitWidth>
+              <access>read-write</access>
+            </field>
+            <field>
+              <name>SUPER_WDT_RST</name>
+              <description>Clear this bit to control the super watchdog reset with its software enable. While it is set, the reset keeps its analog default.</description>
+              <bitOffset>2</bitOffset>
+              <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
           </fields>

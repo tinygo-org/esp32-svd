@@ -23465,10 +23465,17 @@ Bit(1): enable rtc timer after crc</description>
           <resetValue>0xFFFFFFFF</resetValue>
           <fields>
             <field>
-              <name>ANA_FIB_ENA</name>
-              <description>configure analog fib by software</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
+              <name>BOD_RST</name>
+              <description>Clear this bit to control the brownout mode1 reset with BOD_MODE1_CNTL. While it is set, the reset keeps its analog default.</description>
+              <bitOffset>1</bitOffset>
+              <bitWidth>1</bitWidth>
+              <access>read-write</access>
+            </field>
+            <field>
+              <name>PWR_GLITCH_ENA</name>
+              <description>Clear a bit to control its voltage glitch detector with the power glitch reset enable. While a bit is set, the hardware keeps the detector enabled.</description>
+              <bitOffset>2</bitOffset>
+              <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
           </fields>
@@ -23819,19 +23826,23 @@ Bit(1): enable rtc timer after crc</description>
           <fields>
             <field>
               <name>FORCE_DOWNLOAD_BOOT_STATUS</name>
-              <description>get force download mode status</description>
-              <bitOffset>29</bitOffset>
-              <bitWidth>1</bitWidth>
+              <description>Force download mode status. bit1: download boot1, bit0: download boot0.</description>
+              <bitOffset>27</bitOffset>
+              <bitWidth>2</bitWidth>
               <access>read-only</access>
             </field>
             <field>
               <name>FORCE_DOWNLOAD_BOOT</name>
-              <description>enable chip entry download mode or not
-1: enable
-0: no operation</description>
-              <bitOffset>30</bitOffset>
-              <bitWidth>1</bitWidth>
+              <description>Forces the chip into the download mode. 0b00: no operation, 0b01: download boot0 (UART/USB), 0b10: download boot1 (UART/SDIO), 0b11: no operation.</description>
+              <bitOffset>29</bitOffset>
+              <bitWidth>2</bitWidth>
               <access>read-write</access>
+              <writeConstraint>
+                <range>
+                  <minimum>0</minimum>
+                  <maximum>3</maximum>
+                </range>
+              </writeConstraint>
             </field>
             <field>
               <name>HPSYS_SW_RESET</name>
@@ -27672,7 +27683,7 @@ SCL positive edge for a stop condition</description>
 Measurement unit: byte.</description>
               <bitOffset>0</bitOffset>
               <bitWidth>8</bitWidth>
-              <access>read-only</access>
+              <access>read-write</access>
             </field>
           </fields>
         </register>
@@ -28203,7 +28214,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>CLKDIV_SYNC</name>
+          <name>CLKDIV</name>
           <description>Clock divider configuration</description>
           <addressOffset>0x14</addressOffset>
           <size>0x20</size>
@@ -28217,7 +28228,7 @@ Measurement unit: byte.</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>CLKDIV_FRAG</name>
+              <name>FRAG</name>
               <description>Configures the fractional part of the divisor for baud rate generation.</description>
               <bitOffset>20</bitOffset>
               <bitWidth>4</bitWidth>
@@ -28316,7 +28327,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>CONF0_SYNC</name>
+          <name>CONF0</name>
           <description>Configuration register 0</description>
           <addressOffset>0x20</addressOffset>
           <size>0x20</size>
@@ -28541,7 +28552,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>HWFC_CONF_SYNC</name>
+          <name>HWFC_CONF</name>
           <description>Hardware flow control configuration</description>
           <addressOffset>0x2C</addressOffset>
           <size>0x20</size>
@@ -28666,7 +28677,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>SWFC_CONF0_SYNC</name>
+          <name>SWFC_CONF0</name>
           <description>Software flow control character configuration</description>
           <addressOffset>0x3C</addressOffset>
           <size>0x20</size>
@@ -28775,7 +28786,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>TXBRK_CONF_SYNC</name>
+          <name>TXBRK_CONF</name>
           <description>TX break character configuration</description>
           <addressOffset>0x44</addressOffset>
           <size>0x20</size>
@@ -28791,7 +28802,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>IDLE_CONF_SYNC</name>
+          <name>IDLE_CONF</name>
           <description>Frame end idle time configuration</description>
           <addressOffset>0x48</addressOffset>
           <size>0x20</size>
@@ -28814,7 +28825,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>DELAY_CONF_SYNC</name>
+          <name>DELAY_CONF</name>
           <description>RS485 mode configuration</description>
           <addressOffset>0x4C</addressOffset>
           <size>0x20</size>
@@ -28840,7 +28851,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_PRECNT_SYNC</name>
+          <name>AT_CMD_PRECNT</name>
           <description>Pre-sequence timing configuration</description>
           <addressOffset>0x50</addressOffset>
           <size>0x20</size>
@@ -28856,7 +28867,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_POSTCNT_SYNC</name>
+          <name>AT_CMD_POSTCNT</name>
           <description>Post-sequence timing configuration</description>
           <addressOffset>0x54</addressOffset>
           <size>0x20</size>
@@ -28872,7 +28883,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_GAPTOUT_SYNC</name>
+          <name>AT_CMD_GAPTOUT</name>
           <description>Timeout configuration</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -28888,7 +28899,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_CHAR_SYNC</name>
+          <name>AT_CMD_CHAR</name>
           <description>AT escape sequence detection configuration</description>
           <addressOffset>0x5C</addressOffset>
           <size>0x20</size>
@@ -28933,7 +28944,7 @@ Measurement unit: byte.</description>
           </fields>
         </register>
         <register>
-          <name>TOUT_CONF_SYNC</name>
+          <name>TOUT_CONF</name>
           <description>LP UART threshold and allocation configuration</description>
           <addressOffset>0x64</addressOffset>
           <size>0x20</size>
@@ -29050,7 +29061,7 @@ Measurement unit: byte.</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>SCLK_EN</name>
+              <name>RX_SCLK_EN</name>
               <description>Configures whether or not to enable LP UART RX clock.\\
 0: Disable\\
 1: Enable\\</description>
@@ -29066,7 +29077,7 @@ Measurement unit: byte.</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>RST_CORE</name>
+              <name>RX_RST_CORE</name>
               <description>Write 1 and then write 0 to reset LP UART RX.</description>
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>

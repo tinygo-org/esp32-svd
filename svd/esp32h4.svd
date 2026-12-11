@@ -2370,49 +2370,49 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x40038240</resetValue>
           <fields>
             <field>
-              <name>SARADC_START_FORCE</name>
+              <name>START_FORCE</name>
               <description>select software enable saradc sample</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_START</name>
+              <name>START</name>
               <description>software enable saradc sample</description>
               <bitOffset>1</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_SAR_CLK_GATED</name>
+              <name>SAR_CLK_GATED</name>
               <description>SAR clock gated</description>
               <bitOffset>6</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_SAR_CLK_DIV</name>
+              <name>SAR_CLK_DIV</name>
               <description>SAR clock divider</description>
               <bitOffset>7</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_SAR_PATT_LEN</name>
+              <name>SAR_PATT_LEN</name>
               <description>0 ~ 15 means length 1 ~ 16</description>
               <bitOffset>15</bitOffset>
               <bitWidth>3</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_SAR_PATT_P_CLEAR</name>
+              <name>SAR_PATT_P_CLEAR</name>
               <description>clear the pointer of pattern table for DIG ADC1 CTRL</description>
               <bitOffset>23</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_XPD_SAR_FORCE</name>
+              <name>XPD_SAR_FORCE</name>
               <description>force option to xpd sar blocks</description>
               <bitOffset>27</bitOffset>
               <bitWidth>2</bitWidth>
@@ -2426,7 +2426,7 @@ Only valid for DMA-AES operation.</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_WAIT_ARB_CYCLE</name>
+              <name>WAIT_ARB_CYCLE</name>
               <description>wait arbit signal stable after sar_done</description>
               <bitOffset>30</bitOffset>
               <bitWidth>2</bitWidth>
@@ -2442,42 +2442,42 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x0000A1FE</resetValue>
           <fields>
             <field>
-              <name>SARADC_MEAS_NUM_LIMIT</name>
+              <name>MEAS_NUM_LIMIT</name>
               <description>enable max meas num</description>
               <bitOffset>0</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_MAX_MEAS_NUM</name>
+              <name>MAX_MEAS_NUM</name>
               <description>max conversion number</description>
               <bitOffset>1</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_SAR1_INV</name>
+              <name>SAR1_INV</name>
               <description>1: data to DIG ADC1 CTRL is inverted, otherwise not</description>
               <bitOffset>9</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_SAR2_INV</name>
+              <name>SAR2_INV</name>
               <description>1: data to DIG ADC2 CTRL is inverted, otherwise not</description>
               <bitOffset>10</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_TIMER_TARGET</name>
+              <name>TIMER_TARGET</name>
               <description>to set saradc timer target</description>
               <bitOffset>12</bitOffset>
               <bitWidth>12</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_TIMER_EN</name>
+              <name>TIMER_EN</name>
               <description>to enable saradc timer trigger</description>
               <bitOffset>24</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2492,14 +2492,14 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC_FILTER_FACTOR1</name>
+              <name>FILTER_FACTOR1</name>
               <description>Factor of saradc filter1</description>
               <bitOffset>26</bitOffset>
               <bitWidth>3</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_FILTER_FACTOR0</name>
+              <name>FILTER_FACTOR0</name>
               <description>Factor of saradc filter0</description>
               <bitOffset>29</bitOffset>
               <bitWidth>3</bitWidth>
@@ -2515,21 +2515,21 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x00FF0808</resetValue>
           <fields>
             <field>
-              <name>SARADC_XPD_WAIT</name>
+              <name>XPD_WAIT</name>
               <description>saradc_xpd_wait</description>
               <bitOffset>0</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_RSTB_WAIT</name>
+              <name>RSTB_WAIT</name>
               <description>saradc_rstb_wait</description>
               <bitOffset>8</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_STANDBY_WAIT</name>
+              <name>STANDBY_WAIT</name>
               <description>saradc_standby_wait</description>
               <bitOffset>16</bitOffset>
               <bitWidth>8</bitWidth>
@@ -2545,7 +2545,7 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x20000000</resetValue>
           <fields>
             <field>
-              <name>SARADC_SAR1_STATUS</name>
+              <name>SAR1_STATUS</name>
               <description>saradc1 status about data and channel</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
@@ -2561,7 +2561,7 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x20000000</resetValue>
           <fields>
             <field>
-              <name>SARADC_SAR2_STATUS</name>
+              <name>SAR2_STATUS</name>
               <description>saradc2 status about data and channel</description>
               <bitOffset>0</bitOffset>
               <bitWidth>32</bitWidth>
@@ -2577,7 +2577,7 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x00FFFFFF</resetValue>
           <fields>
             <field>
-              <name>SARADC_SAR_PATT_TAB1</name>
+              <name>SAR_PATT_TAB1</name>
               <description>item 0 ~ 3 for pattern table 1 (each item one byte)</description>
               <bitOffset>0</bitOffset>
               <bitWidth>24</bitWidth>
@@ -2593,7 +2593,7 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x00FFFFFF</resetValue>
           <fields>
             <field>
-              <name>SARADC_SAR_PATT_TAB2</name>
+              <name>SAR_PATT_TAB2</name>
               <description>Item 4 ~ 7 for pattern table 1 (each item one byte)</description>
               <bitOffset>0</bitOffset>
               <bitWidth>24</bitWidth>
@@ -2609,21 +2609,21 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x1A000000</resetValue>
           <fields>
             <field>
-              <name>SARADC_ONETIME_ATTEN</name>
+              <name>ONETIME_ATTEN</name>
               <description>configure onetime atten</description>
               <bitOffset>23</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_ONETIME_CHANNEL</name>
+              <name>ONETIME_CHANNEL</name>
               <description>configure onetime channel</description>
               <bitOffset>25</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>SARADC_ONETIME_START</name>
+              <name>ONETIME_START</name>
               <description>trigger adc onetime sample</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2653,56 +2653,56 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x00000900</resetValue>
           <fields>
             <field>
-              <name>ADC_ARB_APB_FORCE</name>
+              <name>APB_FORCE</name>
               <description>adc2 arbiter force to enableapb controller</description>
               <bitOffset>2</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_RTC_FORCE</name>
+              <name>RTC_FORCE</name>
               <description>adc2 arbiter force to enable rtc controller</description>
               <bitOffset>3</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_WIFI_FORCE</name>
+              <name>WIFI_FORCE</name>
               <description>adc2 arbiter force to enable wifi controller</description>
               <bitOffset>4</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_GRANT_FORCE</name>
+              <name>GRANT_FORCE</name>
               <description>adc2 arbiter force grant</description>
               <bitOffset>5</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_APB_PRIORITY</name>
+              <name>APB_PRIORITY</name>
               <description>Set adc2 arbiterapb priority</description>
               <bitOffset>6</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_RTC_PRIORITY</name>
+              <name>RTC_PRIORITY</name>
               <description>Set adc2 arbiter rtc priority</description>
               <bitOffset>8</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_WIFI_PRIORITY</name>
+              <name>WIFI_PRIORITY</name>
               <description>Set adc2 arbiter wifi priority</description>
               <bitOffset>10</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>ADC_ARB_FIX_PRIORITY</name>
+              <name>FIX_PRIORITY</name>
               <description>adc2 arbiter uses fixed priority</description>
               <bitOffset>12</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2718,21 +2718,21 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x03740000</resetValue>
           <fields>
             <field>
-              <name>APB_SARADC_FILTER_CHANNEL1</name>
+              <name>FILTER_CHANNEL1</name>
               <description>configure filter1 to adc channel</description>
               <bitOffset>18</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_FILTER_CHANNEL0</name>
+              <name>FILTER_CHANNEL0</name>
               <description>configure filter0 to adc channel</description>
               <bitOffset>22</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_FILTER_RESET</name>
+              <name>FILTER_RESET</name>
               <description>enable apb_adc1_filter</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2747,7 +2747,7 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC1_DATA</name>
+              <name>SARADC1_DATA</name>
               <description>saradc1 data</description>
               <bitOffset>0</bitOffset>
               <bitWidth>17</bitWidth>
@@ -2762,7 +2762,7 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC2_DATA</name>
+              <name>SARADC2_DATA</name>
               <description>saradc2 data</description>
               <bitOffset>0</bitOffset>
               <bitWidth>17</bitWidth>
@@ -2778,21 +2778,21 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x0003FFED</resetValue>
           <fields>
             <field>
-              <name>APB_SARADC_THRES0_CHANNEL</name>
+              <name>THRES0_CHANNEL</name>
               <description>configure thres0 to adc channel</description>
               <bitOffset>0</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_HIGH</name>
+              <name>THRES0_HIGH</name>
               <description>saradc thres0 monitor thres</description>
               <bitOffset>5</bitOffset>
               <bitWidth>13</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_LOW</name>
+              <name>THRES0_LOW</name>
               <description>saradc thres0 monitor thres</description>
               <bitOffset>18</bitOffset>
               <bitWidth>13</bitWidth>
@@ -2808,21 +2808,21 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x0003FFED</resetValue>
           <fields>
             <field>
-              <name>APB_SARADC_THRES1_CHANNEL</name>
+              <name>THRES1_CHANNEL</name>
               <description>configure thres1 to adc channel</description>
               <bitOffset>0</bitOffset>
               <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_HIGH</name>
+              <name>THRES1_HIGH</name>
               <description>saradc thres1 monitor thres</description>
               <bitOffset>5</bitOffset>
               <bitWidth>13</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_LOW</name>
+              <name>THRES1_LOW</name>
               <description>saradc thres1 monitor thres</description>
               <bitOffset>18</bitOffset>
               <bitWidth>13</bitWidth>
@@ -2837,21 +2837,21 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC_THRES_ALL_EN</name>
+              <name>THRES_ALL_EN</name>
               <description>enable thres to all channel</description>
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_EN</name>
+              <name>THRES1_EN</name>
               <description>enable thres1</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_EN</name>
+              <name>THRES0_EN</name>
               <description>enable thres0</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2866,49 +2866,49 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC_TSENS_INT_ENA</name>
+              <name>TSENS</name>
               <description>tsens low  interrupt enable</description>
               <bitOffset>25</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_LOW_INT_ENA</name>
+              <name>THRES1_LOW</name>
               <description>saradc thres1 low  interrupt enable</description>
               <bitOffset>26</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_LOW_INT_ENA</name>
+              <name>THRES0_LOW</name>
               <description>saradc thres0 low interrupt enable</description>
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_HIGH_INT_ENA</name>
+              <name>THRES1_HIGH</name>
               <description>saradc thres1 high interrupt enable</description>
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_HIGH_INT_ENA</name>
+              <name>THRES0_HIGH</name>
               <description>saradc thres0 high interrupt enable</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC2_DONE_INT_ENA</name>
+              <name>ADC2_DONE</name>
               <description>saradc2 done interrupt enable</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC1_DONE_INT_ENA</name>
+              <name>ADC1_DONE</name>
               <description>saradc1 done interrupt enable</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2923,49 +2923,49 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC_TSENS_INT_RAW</name>
+              <name>TSENS</name>
               <description>saradc tsens  interrupt raw</description>
               <bitOffset>25</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_LOW_INT_RAW</name>
+              <name>THRES1_LOW</name>
               <description>saradc thres1 low  interrupt raw</description>
               <bitOffset>26</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_LOW_INT_RAW</name>
+              <name>THRES0_LOW</name>
               <description>saradc thres0 low interrupt raw</description>
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_HIGH_INT_RAW</name>
+              <name>THRES1_HIGH</name>
               <description>saradc thres1 high interrupt raw</description>
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_HIGH_INT_RAW</name>
+              <name>THRES0_HIGH</name>
               <description>saradc thres0 high interrupt raw</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC2_DONE_INT_RAW</name>
+              <name>ADC2_DONE</name>
               <description>saradc2 done interrupt raw</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_SARADC1_DONE_INT_RAW</name>
+              <name>ADC1_DONE</name>
               <description>saradc1 done interrupt raw</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -2980,49 +2980,49 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC_TSENS_INT_ST</name>
+              <name>TSENS</name>
               <description>saradc tsens  interrupt state</description>
               <bitOffset>25</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_LOW_INT_ST</name>
+              <name>THRES1_LOW</name>
               <description>saradc thres1 low  interrupt state</description>
               <bitOffset>26</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_LOW_INT_ST</name>
+              <name>THRES0_LOW</name>
               <description>saradc thres0 low interrupt state</description>
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_HIGH_INT_ST</name>
+              <name>THRES1_HIGH</name>
               <description>saradc thres1 high interrupt state</description>
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_HIGH_INT_ST</name>
+              <name>THRES0_HIGH</name>
               <description>saradc thres0 high interrupt state</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>APB_SARADC2_DONE_INT_ST</name>
+              <name>ADC2_DONE</name>
               <description>saradc2 done interrupt state</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>APB_SARADC1_DONE_INT_ST</name>
+              <name>ADC1_DONE</name>
               <description>saradc1 done interrupt state</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -3037,53 +3037,60 @@ Only valid for DMA-AES operation.</description>
           <size>0x20</size>
           <fields>
             <field>
-              <name>APB_SARADC_TSENS_INT_CLR</name>
+              <name>TSENS</name>
               <description>saradc tsens  interrupt clear</description>
               <bitOffset>25</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_LOW_INT_CLR</name>
+              <name>THRES1_LOW</name>
               <description>saradc thres1 low  interrupt clear</description>
               <bitOffset>26</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_LOW_INT_CLR</name>
+              <name>THRES0_LOW</name>
               <description>saradc thres0 low interrupt clear</description>
               <bitOffset>27</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
             <field>
-              <name>APB_SARADC_THRES1_HIGH_INT_CLR</name>
+              <name>THRES1_HIGH</name>
               <description>saradc thres1 high interrupt clear</description>
               <bitOffset>28</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
             <field>
-              <name>APB_SARADC_THRES0_HIGH_INT_CLR</name>
+              <name>THRES0_HIGH</name>
               <description>saradc thres0 high interrupt clear</description>
               <bitOffset>29</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
             <field>
-              <name>APB_SARADC2_DONE_INT_CLR</name>
+              <name>ADC2_DONE</name>
               <description>saradc2 done interrupt clear</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
             <field>
-              <name>APB_SARADC1_DONE_INT_CLR</name>
+              <name>ADC1_DONE</name>
               <description>saradc1 done interrupt clear</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
               <access>write-only</access>
+              <modifiedWriteValues>oneToClear</modifiedWriteValues>
             </field>
           </fields>
         </register>
@@ -3095,21 +3102,21 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x000000FF</resetValue>
           <fields>
             <field>
-              <name>APB_ADC_EOF_NUM</name>
+              <name>ADC_EOF_NUM</name>
               <description>the dma_in_suc_eof gen when sample cnt = spi_eof_num</description>
               <bitOffset>0</bitOffset>
               <bitWidth>16</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_ADC_RESET_FSM</name>
+              <name>ADC_RESET_FSM</name>
               <description>reset_apb_adc_state</description>
               <bitOffset>30</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>APB_ADC_TRANS</name>
+              <name>ADC_TRANS</name>
               <description>enable apb_adc use spi_dma</description>
               <bitOffset>31</bitOffset>
               <bitWidth>1</bitWidth>
@@ -3162,35 +3169,35 @@ Only valid for DMA-AES operation.</description>
           </fields>
         </register>
         <register>
-          <name>APB_TSENS_CTRL</name>
+          <name>TSENS_CTRL</name>
           <description>digital tsens configure register</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
           <resetValue>0x00018080</resetValue>
           <fields>
             <field>
-              <name>TSENS_OUT</name>
+              <name>OUT</name>
               <description>temperature sensor data out</description>
               <bitOffset>0</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-only</access>
             </field>
             <field>
-              <name>TSENS_IN_INV</name>
+              <name>IN_INV</name>
               <description>invert temperature sensor data</description>
               <bitOffset>13</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>TSENS_CLK_DIV</name>
+              <name>CLK_DIV</name>
               <description>temperature sensor clock divider</description>
               <bitOffset>14</bitOffset>
               <bitWidth>8</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>TSENS_PU</name>
+              <name>PU</name>
               <description>temperature sensor power up</description>
               <bitOffset>22</bitOffset>
               <bitWidth>1</bitWidth>
@@ -3206,28 +3213,28 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x00004002</resetValue>
           <fields>
             <field>
-              <name>TSENS_XPD_WAIT</name>
+              <name>XPD_WAIT</name>
               <description>the time that power up tsens need wait</description>
               <bitOffset>0</bitOffset>
               <bitWidth>12</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>TSENS_XPD_FORCE</name>
+              <name>XPD_FORCE</name>
               <description>force power up tsens</description>
               <bitOffset>12</bitOffset>
               <bitWidth>2</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>TSENS_CLK_INV</name>
+              <name>CLK_INV</name>
               <description>inv tsens clk</description>
               <bitOffset>14</bitOffset>
               <bitWidth>1</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>TSENS_CLK_SEL</name>
+              <name>CLK_SEL</name>
               <description>tsens clk select</description>
               <bitOffset>15</bitOffset>
               <bitWidth>1</bitWidth>
@@ -3243,7 +3250,7 @@ Only valid for DMA-AES operation.</description>
           <resetValue>0x00008000</resetValue>
           <fields>
             <field>
-              <name>APB_SARADC_CALI_CFG</name>
+              <name>CFG</name>
               <description>saradc cali factor</description>
               <bitOffset>0</bitOffset>
               <bitWidth>17</bitWidth>
@@ -3252,7 +3259,7 @@ Only valid for DMA-AES operation.</description>
           </fields>
         </register>
         <register>
-          <name>APB_TSENS_WAKE</name>
+          <name>TSENS_WAKE</name>
           <description>digital tsens configure register</description>
           <addressOffset>0x64</addressOffset>
           <size>0x20</size>
@@ -3296,21 +3303,21 @@ Only valid for DMA-AES operation.</description>
           </fields>
         </register>
         <register>
-          <name>APB_TSENS_SAMPLE</name>
+          <name>TSENS_SAMPLE</name>
           <description>digital tsens configure register</description>
           <addressOffset>0x68</addressOffset>
           <size>0x20</size>
           <resetValue>0x00000014</resetValue>
           <fields>
             <field>
-              <name>TSENS_SAMPLE_RATE</name>
+              <name>RATE</name>
               <description>HW sample rate</description>
               <bitOffset>0</bitOffset>
               <bitWidth>16</bitWidth>
               <access>read-write</access>
             </field>
             <field>
-              <name>TSENS_SAMPLE_EN</name>
+              <name>EN</name>
               <description>HW sample en</description>
               <bitOffset>16</bitOffset>
               <bitWidth>1</bitWidth>

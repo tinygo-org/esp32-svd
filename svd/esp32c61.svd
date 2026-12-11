@@ -22886,10 +22886,17 @@ Measurement unit: i2c_sclk \\</description>
           <resetValue>0xFFFFFFFF</resetValue>
           <fields>
             <field>
-              <name>ANA_FIB_ENA</name>
-              <description>need_des</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>32</bitWidth>
+              <name>BOD_RST</name>
+              <description>Clear this bit to control the brownout mode1 reset with BOD_MODE1_CNTL. While it is set, the reset keeps its analog default.</description>
+              <bitOffset>1</bitOffset>
+              <bitWidth>1</bitWidth>
+              <access>read-write</access>
+            </field>
+            <field>
+              <name>PWR_GLITCH_ENA</name>
+              <description>Clear a bit to control its voltage glitch detector with the power glitch reset enable. While a bit is set, the hardware keeps the detector enabled.</description>
+              <bitOffset>2</bitOffset>
+              <bitWidth>4</bitWidth>
               <access>read-write</access>
             </field>
           </fields>
