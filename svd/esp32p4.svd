@@ -34251,12 +34251,12 @@ SCL positive edge for a stop condition</description>
           </fields>
         </register>
         <register>
-          <dim>255</dim>
+          <dim>256</dim>
           <dimIncrement>0x4</dimIncrement>
-          <dimIndex>1-255</dimIndex>
-          <name>FUNC%s_IN_SEL_CFG</name>
+          <dimIndex>0-255</dimIndex>
+          <name>FUNC_IN_SEL_CFG[%s]</name>
           <description>GPIO input function configuration register</description>
-          <addressOffset>0x15C</addressOffset>
+          <addressOffset>0x158</addressOffset>
           <size>0x20</size>
           <access>read-write</access>
           <fields>
