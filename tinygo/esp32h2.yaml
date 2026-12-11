@@ -23,6 +23,10 @@ IO_MUX:
   _modify:
     GPIO%s:
       name: GPIO[%s]
+PLIC_MX:
+  _modify:
+    MXINT%s_PRI:
+      name: MXINT_PRI[%s]
 SPI1:
   _modify:
     W%s:
