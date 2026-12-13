@@ -21,6 +21,39 @@ IO_MUX:
   _modify:
     GPIO%s:
       name: GPIO[%s]
+RTC_IO:
+  # The RTC pad registers from TOUCH_PAD0 to RTC_PAD21 are one list at
+  # 0x84. TOUCH fields are on pads 0 to 14, DAC fields on pads 17 and 18.
+  _delete:
+    - XTAL_32P_PAD
+    - XTAL_32N_PAD
+    - PAD_DAC%s
+    - RTC_PAD19
+    - RTC_PAD20
+    - RTC_PAD21
+  _modify:
+    TOUCH_PAD%s:
+      name: RTC_PAD[%s]
+      description: configure RTC PAD%s
+      dim: 22
+      dimIndex: 0-21
+  RTC_PAD*:
+    _add:
+      DAC:
+        description: PDAC_DAC
+        bitOffset: 3
+        bitWidth: 8
+        access: read-write
+      XPD_DAC:
+        description: PDAC_XPD_DAC
+        bitOffset: 11
+        bitWidth: 1
+        access: read-write
+      DAC_XPD_FORCE:
+        description: "1: use reg_pdac_xpd_dac to control PDAC_XPD_DAC,0: use SAR ADC FSM to control PDAC_XPD_DAC"
+        bitOffset: 12
+        bitWidth: 1
+        access: read-write
 SPI1:
   _modify:
     W%s:
