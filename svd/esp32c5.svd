@@ -365,7 +365,7 @@
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>KEY%s</name>
+          <name>KEY[%s]</name>
           <description>AES key data register %s</description>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
@@ -389,7 +389,7 @@
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-3</dimIndex>
-          <name>TEXT_IN%s</name>
+          <name>TEXT_IN[%s]</name>
           <description>Source text data register %s</description>
           <addressOffset>0x20</addressOffset>
           <size>0x20</size>
@@ -413,7 +413,7 @@
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-3</dimIndex>
-          <name>TEXT_OUT%s</name>
+          <name>TEXT_OUT[%s]</name>
           <description>Result text data register %s</description>
           <addressOffset>0x30</addressOffset>
           <size>0x20</size>
