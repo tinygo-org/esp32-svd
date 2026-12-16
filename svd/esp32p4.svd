@@ -244,135 +244,131 @@
             </field>
           </fields>
         </register>
-        <register>
+        <cluster>
           <dim>48</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-47</dimIndex>
-          <name>INT_IP%s</name>
-          <description>Interrupt pending register.</description>
+          <name>INT[%s]</name>
+          <description>Cluster INT[%s], containing INT_IP*, INT_IE*, INT_ATTR*, INT_CTL*</description>
           <addressOffset>0x1000</addressOffset>
-          <size>0x8</size>
-          <fields>
-            <field>
-              <name>INT_IP</name>
-              <description>Interrupt pending bit.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <dim>48</dim>
-          <dimIncrement>0x4</dimIncrement>
-          <dimIndex>0-47</dimIndex>
-          <name>INT_IE%s</name>
-          <description>Interrupt enable register.</description>
-          <addressOffset>0x1001</addressOffset>
-          <size>0x8</size>
-          <fields>
-            <field>
-              <name>INT_IE</name>
-              <description>Interrupt enable bit.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <dim>48</dim>
-          <dimIncrement>0x4</dimIncrement>
-          <dimIndex>0-47</dimIndex>
-          <name>INT_ATTR%s</name>
-          <description>Interrupt attribute register.</description>
-          <addressOffset>0x1002</addressOffset>
-          <size>0x8</size>
-          <fields>
-            <field>
-              <name>SHV</name>
-              <description>Configures hardware vectoring for the ith CLIC machine mode interrupt.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
+          <register>
+            <name>IP</name>
+            <description>Interrupt pending register.</description>
+            <addressOffset>0x0</addressOffset>
+            <size>0x8</size>
+            <fields>
+              <field>
+                <name>INT_IP</name>
+                <description>Interrupt pending bit.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+            </fields>
+          </register>
+          <register>
+            <name>IE</name>
+            <description>Interrupt enable register.</description>
+            <addressOffset>0x1</addressOffset>
+            <size>0x8</size>
+            <fields>
+              <field>
+                <name>INT_IE</name>
+                <description>Interrupt enable bit.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+            </fields>
+          </register>
+          <register>
+            <name>ATTR</name>
+            <description>Interrupt attribute register.</description>
+            <addressOffset>0x2</addressOffset>
+            <size>0x8</size>
+            <fields>
+              <field>
                 <name>SHV</name>
-                <enumeratedValue>
-                  <name>SOFTWARE</name>
-                  <description>Not hardware vectored. Upon taking this interrupt, the CPU will jump to the address configured in mtvec.</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>HARDWARE</name>
-                  <description>Hardware vectored. Upon taking this interrupt, the CPU will jump to the word address stored at (mtvt + 4*i) relative to the base address configured in mtvt.</description>
-                  <value>1</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-            <field>
-              <name>TRIG</name>
-              <description>Configures the trigger type and polarity of the ith CLIC machine mode interrupt.</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-write</access>
-              <enumeratedValues>
+                <description>Configures hardware vectoring for the ith CLIC machine mode interrupt.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+                <enumeratedValues>
+                  <name>SHV</name>
+                  <enumeratedValue>
+                    <name>SOFTWARE</name>
+                    <description>Not hardware vectored. Upon taking this interrupt, the CPU will jump to the address configured in mtvec.</description>
+                    <value>0</value>
+                  </enumeratedValue>
+                  <enumeratedValue>
+                    <name>HARDWARE</name>
+                    <description>Hardware vectored. Upon taking this interrupt, the CPU will jump to the word address stored at (mtvt + 4*i) relative to the base address configured in mtvt.</description>
+                    <value>1</value>
+                  </enumeratedValue>
+                </enumeratedValues>
+              </field>
+              <field>
                 <name>TRIG</name>
-                <enumeratedValue>
-                  <name>POSITIVE_LEVEL</name>
-                  <description>interrupt is positive level-triggered</description>
-                  <value>0</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>POSITIVE_EDGE</name>
-                  <description>interrupt is positive edge-triggered</description>
-                  <value>1</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>NEGATIVE_LEVEL</name>
-                  <description>interrupt is negative level-triggered</description>
-                  <value>2</value>
-                </enumeratedValue>
-                <enumeratedValue>
-                  <name>NEGATIVE_EDGE</name>
-                  <description>interrupt is negative edge-triggered</description>
-                  <value>3</value>
-                </enumeratedValue>
-              </enumeratedValues>
-            </field>
-            <field>
-              <name>MODE</name>
-              <description>Configures the privilege mode of the ith CLIC interrupt. This is hardwired to 0x3 as user mode interrupts are not supported.</description>
-              <bitOffset>6</bitOffset>
-              <bitWidth>2</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <dim>48</dim>
-          <dimIncrement>0x4</dimIncrement>
-          <dimIndex>0-47</dimIndex>
-          <name>INT_CTL%s</name>
-          <description>Interrupt level control register.</description>
-          <addressOffset>0x1003</addressOffset>
-          <size>0x8</size>
-          <fields>
-            <field>
-              <name>CTL</name>
-              <description>Configures the level and priority of the ith CLIC machine mode interrupt.</description>
-              <bitOffset>5</bitOffset>
-              <bitWidth>3</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RESERVED</name>
-              <description>Reserved bits.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>5</bitWidth>
-              <access>read-only</access>
-            </field>
-          </fields>
-        </register>
+                <description>Configures the trigger type and polarity of the ith CLIC machine mode interrupt.</description>
+                <bitOffset>1</bitOffset>
+                <bitWidth>2</bitWidth>
+                <access>read-write</access>
+                <enumeratedValues>
+                  <name>TRIG</name>
+                  <enumeratedValue>
+                    <name>POSITIVE_LEVEL</name>
+                    <description>interrupt is positive level-triggered</description>
+                    <value>0</value>
+                  </enumeratedValue>
+                  <enumeratedValue>
+                    <name>POSITIVE_EDGE</name>
+                    <description>interrupt is positive edge-triggered</description>
+                    <value>1</value>
+                  </enumeratedValue>
+                  <enumeratedValue>
+                    <name>NEGATIVE_LEVEL</name>
+                    <description>interrupt is negative level-triggered</description>
+                    <value>2</value>
+                  </enumeratedValue>
+                  <enumeratedValue>
+                    <name>NEGATIVE_EDGE</name>
+                    <description>interrupt is negative edge-triggered</description>
+                    <value>3</value>
+                  </enumeratedValue>
+                </enumeratedValues>
+              </field>
+              <field>
+                <name>MODE</name>
+                <description>Configures the privilege mode of the ith CLIC interrupt. This is hardwired to 0x3 as user mode interrupts are not supported.</description>
+                <bitOffset>6</bitOffset>
+                <bitWidth>2</bitWidth>
+                <access>read-only</access>
+              </field>
+            </fields>
+          </register>
+          <register>
+            <name>CTL</name>
+            <description>Interrupt level control register.</description>
+            <addressOffset>0x3</addressOffset>
+            <size>0x8</size>
+            <fields>
+              <field>
+                <name>CTL</name>
+                <description>Configures the level and priority of the ith CLIC machine mode interrupt.</description>
+                <bitOffset>5</bitOffset>
+                <bitWidth>3</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RESERVED</name>
+                <description>Reserved bits.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>5</bitWidth>
+                <access>read-only</access>
+              </field>
+            </fields>
+          </register>
+        </cluster>
       </registers>
     </peripheral>
     <peripheral>

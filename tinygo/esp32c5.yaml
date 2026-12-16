@@ -37,3 +37,21 @@ SPI2:
   _modify:
     W%s:
       name: W[%s]
+# svdtools collects a cluster from single registers, so expand the four
+# interleaved per-interrupt CLIC lists first.
+CLIC:
+  _expand_array:
+    INT_IP%s: {}
+    INT_IE%s: {}
+    INT_ATTR%s: {}
+    INT_CTL%s: {}
+  _cluster:
+    INT[%s]:
+      INT_IP*:
+        name: IP
+      INT_IE*:
+        name: IE
+      INT_ATTR*:
+        name: ATTR
+      INT_CTL*:
+        name: CTL
