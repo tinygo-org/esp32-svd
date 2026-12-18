@@ -215,6 +215,21 @@
             </field>
           </fields>
         </register>
+        <register>
+          <name>INT_THRESH</name>
+          <addressOffset>0x8</addressOffset>
+          <size>0x20</size>
+          <resetValue>0x00000000</resetValue>
+          <fields>
+            <field>
+              <name>CPU_INT_THRESH</name>
+              <description>Threshold for machine mode interruption.</description>
+              <bitOffset>24</bitOffset>
+              <bitWidth>8</bitWidth>
+              <access>read-write</access>
+            </field>
+          </fields>
+        </register>
         <cluster>
           <dim>48</dim>
           <dimIncrement>0x4</dimIncrement>

@@ -244,6 +244,21 @@
             </field>
           </fields>
         </register>
+        <register>
+          <name>INT_THRESH</name>
+          <addressOffset>0x8</addressOffset>
+          <size>0x20</size>
+          <resetValue>0x00000000</resetValue>
+          <fields>
+            <field>
+              <name>CPU_INT_THRESH</name>
+              <description>Threshold for machine mode interruption.</description>
+              <bitOffset>24</bitOffset>
+              <bitWidth>8</bitWidth>
+              <access>read-write</access>
+            </field>
+          </fields>
+        </register>
         <cluster>
           <dim>48</dim>
           <dimIncrement>0x4</dimIncrement>
@@ -72314,7 +72329,7 @@ Measurement unit: i2c_sclk \\</description>
               <description>UART 0 accesses FIFO via this register.</description>
               <bitOffset>0</bitOffset>
               <bitWidth>8</bitWidth>
-              <access>read-only</access>
+              <access>read-write</access>
             </field>
           </fields>
         </register>
@@ -72845,7 +72860,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>CLKDIV_SYNC</name>
+          <name>CLKDIV</name>
           <description>Clock divider configuration</description>
           <addressOffset>0x14</addressOffset>
           <size>0x20</size>
@@ -72859,7 +72874,7 @@ Measurement unit: i2c_sclk \\</description>
               <access>read-write</access>
             </field>
             <field>
-              <name>CLKDIV_FRAG</name>
+              <name>FRAG</name>
               <description>The decimal part of the frequency divider factor.</description>
               <bitOffset>20</bitOffset>
               <bitWidth>4</bitWidth>
@@ -72956,7 +72971,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>CONF0_SYNC</name>
+          <name>CONF0</name>
           <description>Configuration register 0</description>
           <addressOffset>0x20</addressOffset>
           <size>0x20</size>
@@ -73135,7 +73150,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>HWFC_CONF_SYNC</name>
+          <name>HWFC_CONF</name>
           <description>Hardware flow-control configuration</description>
           <addressOffset>0x2C</addressOffset>
           <size>0x20</size>
@@ -73252,7 +73267,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>SWFC_CONF0_SYNC</name>
+          <name>SWFC_CONF0</name>
           <description>Software flow-control character configuration</description>
           <addressOffset>0x3C</addressOffset>
           <size>0x20</size>
@@ -73347,7 +73362,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>TXBRK_CONF_SYNC</name>
+          <name>TXBRK_CONF</name>
           <description>Tx Break character configuration</description>
           <addressOffset>0x44</addressOffset>
           <size>0x20</size>
@@ -73363,7 +73378,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>IDLE_CONF_SYNC</name>
+          <name>IDLE_CONF</name>
           <description>Frame-end idle configuration</description>
           <addressOffset>0x48</addressOffset>
           <size>0x20</size>
@@ -73386,7 +73401,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>RS485_CONF_SYNC</name>
+          <name>RS485_CONF</name>
           <description>RS485 mode configuration</description>
           <addressOffset>0x4C</addressOffset>
           <size>0x20</size>
@@ -73408,7 +73423,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_PRECNT_SYNC</name>
+          <name>AT_CMD_PRECNT</name>
           <description>Pre-sequence timing configuration</description>
           <addressOffset>0x50</addressOffset>
           <size>0x20</size>
@@ -73424,7 +73439,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_POSTCNT_SYNC</name>
+          <name>AT_CMD_POSTCNT</name>
           <description>Post-sequence timing configuration</description>
           <addressOffset>0x54</addressOffset>
           <size>0x20</size>
@@ -73440,7 +73455,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_GAPTOUT_SYNC</name>
+          <name>AT_CMD_GAPTOUT</name>
           <description>Timeout configuration</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -73456,7 +73471,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>AT_CMD_CHAR_SYNC</name>
+          <name>AT_CMD_CHAR</name>
           <description>AT escape sequence detection configuration</description>
           <addressOffset>0x5C</addressOffset>
           <size>0x20</size>
@@ -73501,7 +73516,7 @@ Measurement unit: i2c_sclk \\</description>
           </fields>
         </register>
         <register>
-          <name>TOUT_CONF_SYNC</name>
+          <name>TOUT_CONF</name>
           <description>UART threshold and allocation configuration</description>
           <addressOffset>0x64</addressOffset>
           <size>0x20</size>
