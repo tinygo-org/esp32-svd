@@ -19758,7 +19758,7 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%sDATA</name>
+          <name>CHDATA[%s]</name>
           <description>The read and write  data register for CHANNEL%s by apb fifo access.</description>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
@@ -19775,7 +19775,7 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%s_TX_CONF0</name>
+          <name>CH_TX_CONF0[%s]</name>
           <description>Channel %s configure register 0</description>
           <addressOffset>0x20</addressOffset>
           <size>0x20</size>
@@ -19892,140 +19892,142 @@ Any pulses with width less than this will be ignored when the filter is enabled.
             </field>
           </fields>
         </register>
-        <register>
+        <cluster>
           <dim>4</dim>
           <dimIncrement>0x8</dimIncrement>
-          <dimIndex>4-7</dimIndex>
-          <name>CH%s_RX_CONF0</name>
-          <description>Channel %s configure register 0</description>
+          <dimIndex>0-3</dimIndex>
+          <name>CH_RX_CONF[%s]</name>
+          <description>Cluster CH_RX_CONF[%s], containing CH*_RX_CONF0, CH*_RX_CONF1</description>
           <addressOffset>0x30</addressOffset>
-          <size>0x20</size>
-          <resetValue>0x317FFF02</resetValue>
-          <fields>
-            <field>
-              <name>DIV_CNT</name>
-              <description>This register is used to configure the divider for clock of CHANNEL%s.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>IDLE_THRES</name>
-              <description>When no edge is detected on the input signal and continuous clock cycles is longer than this register value, received process is finished.</description>
-              <bitOffset>8</bitOffset>
-              <bitWidth>15</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_SIZE</name>
-              <description>This register is used to configure the maximum size of memory allocated to CHANNEL%s.</description>
-              <bitOffset>24</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CARRIER_EN</name>
-              <description>This is the carrier modulation enable-control bit for CHANNEL%s. 1: Add carrier modulation in the output signal. 0: No carrier modulation in sig_out.</description>
-              <bitOffset>28</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CARRIER_OUT_LV</name>
-              <description>This bit is used to configure the position of carrier wave for CHANNEL%s.
+          <register>
+            <name>CONF0</name>
+            <description>Channel 0 configure register 0</description>
+            <addressOffset>0x0</addressOffset>
+            <size>0x20</size>
+            <resetValue>0x317FFF02</resetValue>
+            <fields>
+              <field>
+                <name>DIV_CNT</name>
+                <description>This register is used to configure the divider for clock of CHANNEL%s.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>8</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>IDLE_THRES</name>
+                <description>When no edge is detected on the input signal and continuous clock cycles is longer than this register value, received process is finished.</description>
+                <bitOffset>8</bitOffset>
+                <bitWidth>15</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_SIZE</name>
+                <description>This register is used to configure the maximum size of memory allocated to CHANNEL%s.</description>
+                <bitOffset>24</bitOffset>
+                <bitWidth>4</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CARRIER_EN</name>
+                <description>This is the carrier modulation enable-control bit for CHANNEL%s. 1: Add carrier modulation in the output signal. 0: No carrier modulation in sig_out.</description>
+                <bitOffset>28</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CARRIER_OUT_LV</name>
+                <description>This bit is used to configure the position of carrier wave for CHANNEL%s.
 
 1'h0: add carrier wave on low level.
 
 1'h1: add carrier wave on high level.</description>
-              <bitOffset>29</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <dim>4</dim>
-          <dimIncrement>0x8</dimIncrement>
-          <dimIndex>4-7</dimIndex>
-          <name>CH%s_RX_CONF1</name>
-          <description>Channel %s configure register 1</description>
-          <addressOffset>0x34</addressOffset>
-          <size>0x20</size>
-          <resetValue>0x000001E8</resetValue>
-          <fields>
-            <field>
-              <name>RX_EN</name>
-              <description>Set this bit to enable receiver to receive data on CHANNEL%s.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_WR_RST</name>
-              <description>Set this bit to reset write ram address for CHANNEL%s by accessing receiver.</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-            <field>
-              <name>APB_MEM_RST</name>
-              <description>Set this bit to reset W/R ram address for CHANNEL%s by accessing apb fifo.</description>
-              <bitOffset>2</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-            <field>
-              <name>MEM_OWNER</name>
-              <description>This register marks the ownership of CHANNEL%s's ram block.
+                <bitOffset>29</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+            </fields>
+          </register>
+          <register>
+            <name>CONF1</name>
+            <description>Channel 0 configure register 1</description>
+            <addressOffset>0x4</addressOffset>
+            <size>0x20</size>
+            <resetValue>0x000001E8</resetValue>
+            <fields>
+              <field>
+                <name>RX_EN</name>
+                <description>Set this bit to enable receiver to receive data on CHANNEL%s.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_WR_RST</name>
+                <description>Set this bit to reset write ram address for CHANNEL%s by accessing receiver.</description>
+                <bitOffset>1</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+              <field>
+                <name>APB_MEM_RST</name>
+                <description>Set this bit to reset W/R ram address for CHANNEL%s by accessing apb fifo.</description>
+                <bitOffset>2</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+              <field>
+                <name>MEM_OWNER</name>
+                <description>This register marks the ownership of CHANNEL%s's ram block.
 
 1'h1: Receiver is using the ram. 
 
 1'h0: APB bus is using the ram.</description>
-              <bitOffset>3</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_FILTER_EN</name>
-              <description>This is the receive filter's enable bit for CHANNEL%s.</description>
-              <bitOffset>4</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_FILTER_THRES</name>
-              <description>Ignores the input pulse when its width is smaller than this register value in APB clock periods (in receive mode).</description>
-              <bitOffset>5</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_RX_WRAP_EN</name>
-              <description>This is the channel %s enable bit for wraparound mode: it will resume receiving at the start when the data to be received is more than its memory size.</description>
-              <bitOffset>13</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>AFIFO_RST</name>
-              <description>Reserved</description>
-              <bitOffset>14</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-            <field>
-              <name>CONF_UPDATE</name>
-              <description>synchronization bit for CHANNEL%s</description>
-              <bitOffset>15</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-          </fields>
-        </register>
+                <bitOffset>3</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_FILTER_EN</name>
+                <description>This is the receive filter's enable bit for CHANNEL%s.</description>
+                <bitOffset>4</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_FILTER_THRES</name>
+                <description>Ignores the input pulse when its width is smaller than this register value in APB clock periods (in receive mode).</description>
+                <bitOffset>5</bitOffset>
+                <bitWidth>8</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_RX_WRAP_EN</name>
+                <description>This is the channel %s enable bit for wraparound mode: it will resume receiving at the start when the data to be received is more than its memory size.</description>
+                <bitOffset>13</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>AFIFO_RST</name>
+                <description>Reserved</description>
+                <bitOffset>14</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+              <field>
+                <name>CONF_UPDATE</name>
+                <description>synchronization bit for CHANNEL%s</description>
+                <bitOffset>15</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+            </fields>
+          </register>
+        </cluster>
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%s_TX_STATUS</name>
+          <name>CH_TX_STATUS[%s]</name>
           <description>Channel %s status register</description>
           <addressOffset>0x50</addressOffset>
           <size>0x20</size>
@@ -20070,7 +20072,8 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%s_RX_STATUS</name>
+          <dimIndex>0-3</dimIndex>
+          <name>CH_RX_STATUS[%s]</name>
           <description>Channel %s status register</description>
           <addressOffset>0x60</addressOffset>
           <size>0x20</size>
@@ -20491,7 +20494,7 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%sCARRIER_DUTY</name>
+          <name>CHCARRIER_DUTY[%s]</name>
           <description>Channel %s duty cycle configuration register</description>
           <addressOffset>0x80</addressOffset>
           <size>0x20</size>
@@ -20516,7 +20519,8 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%s_RX_CARRIER_RM</name>
+          <dimIndex>0-3</dimIndex>
+          <name>CH_RX_CARRIER_RM[%s]</name>
           <description>Channel %s carrier remove register</description>
           <addressOffset>0x90</addressOffset>
           <size>0x20</size>
@@ -20540,7 +20544,7 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%s_TX_LIM</name>
+          <name>CH_TX_LIM[%s]</name>
           <description>Channel %s Tx event configuration register</description>
           <addressOffset>0xA0</addressOffset>
           <size>0x20</size>
@@ -20586,7 +20590,8 @@ Any pulses with width less than this will be ignored when the filter is enabled.
         <register>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>CH%s_RX_LIM</name>
+          <dimIndex>0-3</dimIndex>
+          <name>CH_RX_LIM[%s]</name>
           <description>Channel %s Rx event configuration register</description>
           <addressOffset>0xB0</addressOffset>
           <size>0x20</size>

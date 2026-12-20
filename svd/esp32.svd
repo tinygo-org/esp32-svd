@@ -17307,177 +17307,179 @@
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>CH%sDATA</name>
+          <name>CHDATA[%s]</name>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
         </register>
-        <register>
+        <cluster>
           <dim>8</dim>
           <dimIncrement>0x8</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>CH%sCONF0</name>
+          <name>CHCONF[%s]</name>
+          <description>Cluster CHCONF[%s], containing CH*CONF0, CH*CONF1</description>
           <addressOffset>0x20</addressOffset>
-          <size>0x20</size>
-          <resetValue>0x31100002</resetValue>
-          <fields>
-            <field>
-              <name>DIV_CNT</name>
-              <description>This register is used to configure the  frequency divider's factor in channel0.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>IDLE_THRES</name>
-              <description>In receive mode when no edge is detected on the input signal for longer than reg_idle_thres_ch0 then the receive process is done.</description>
-              <bitOffset>8</bitOffset>
-              <bitWidth>16</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_SIZE</name>
-              <description>This register is used to configure the the amount of memory blocks allocated to channel0.</description>
-              <bitOffset>24</bitOffset>
-              <bitWidth>4</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CARRIER_EN</name>
-              <description>This is the carrier modulation enable control bit for channel0.</description>
-              <bitOffset>28</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CARRIER_OUT_LV</name>
-              <description>This bit is used to configure the way carrier wave is modulated for  channel0.1'b1:transmit on low output level  1'b0:transmit  on high output level.</description>
-              <bitOffset>29</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_PD</name>
-              <description>This bit is used to reduce power consumed by mem. 1:mem is in low power state.</description>
-              <bitOffset>30</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CLK_EN</name>
-              <description>This bit  is used  to control clock.when software config RMT internal registers  it controls the register clock.</description>
-              <bitOffset>31</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <dim>8</dim>
-          <dimIncrement>0x8</dimIncrement>
-          <dimIndex>0-7</dimIndex>
-          <name>CH%sCONF1</name>
-          <addressOffset>0x24</addressOffset>
-          <size>0x20</size>
-          <resetValue>0x00000F20</resetValue>
-          <fields>
-            <field>
-              <name>TX_START</name>
-              <description>Set this bit to start sending data for channel0.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_EN</name>
-              <description>Set this bit to enbale receving data for channel0.</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_WR_RST</name>
-              <description>Set this bit to reset write ram address for channel0 by receiver access.</description>
-              <bitOffset>2</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_RD_RST</name>
-              <description>Set this bit to reset read ram address for channel0 by transmitter access.</description>
-              <bitOffset>3</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>APB_MEM_RST</name>
-              <description>Set this bit to reset W/R ram address for channel0 by apb fifo access</description>
-              <bitOffset>4</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_OWNER</name>
-              <description>This is the mark of channel0's ram usage right.1'b1：receiver uses the ram  0：transmitter uses the ram</description>
-              <bitOffset>5</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>TX_CONTI_MODE</name>
-              <description>Set this bit to continue sending  from the first data to the last data in channel0 again and again.</description>
-              <bitOffset>6</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_FILTER_EN</name>
-              <description>This is the receive filter enable bit for channel0.</description>
-              <bitOffset>7</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_FILTER_THRES</name>
-              <description>in receive mode  channel0 ignore input pulse when the pulse width is smaller then this value.</description>
-              <bitOffset>8</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>REF_CNT_RST</name>
-              <description>This bit is used to reset divider in channel0.</description>
-              <bitOffset>16</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>REF_ALWAYS_ON</name>
-              <description>This bit is used to select base clock. 1'b1:clk_apb  1'b0:clk_ref</description>
-              <bitOffset>17</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>IDLE_OUT_LV</name>
-              <description>This bit configures the output signal's level for channel0 in IDLE state.</description>
-              <bitOffset>18</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>IDLE_OUT_EN</name>
-              <description>This is the output enable control bit for channel0 in IDLE state.</description>
-              <bitOffset>19</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
+          <register>
+            <name>CONF0</name>
+            <addressOffset>0x0</addressOffset>
+            <size>0x20</size>
+            <resetValue>0x31100002</resetValue>
+            <fields>
+              <field>
+                <name>DIV_CNT</name>
+                <description>This register is used to configure the  frequency divider's factor in channel0.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>8</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>IDLE_THRES</name>
+                <description>In receive mode when no edge is detected on the input signal for longer than reg_idle_thres_ch0 then the receive process is done.</description>
+                <bitOffset>8</bitOffset>
+                <bitWidth>16</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_SIZE</name>
+                <description>This register is used to configure the the amount of memory blocks allocated to channel0.</description>
+                <bitOffset>24</bitOffset>
+                <bitWidth>4</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CARRIER_EN</name>
+                <description>This is the carrier modulation enable control bit for channel0.</description>
+                <bitOffset>28</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CARRIER_OUT_LV</name>
+                <description>This bit is used to configure the way carrier wave is modulated for  channel0.1'b1:transmit on low output level  1'b0:transmit  on high output level.</description>
+                <bitOffset>29</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_PD</name>
+                <description>This bit is used to reduce power consumed by mem. 1:mem is in low power state.</description>
+                <bitOffset>30</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CLK_EN</name>
+                <description>This bit  is used  to control clock.when software config RMT internal registers  it controls the register clock.</description>
+                <bitOffset>31</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+            </fields>
+          </register>
+          <register>
+            <name>CONF1</name>
+            <addressOffset>0x4</addressOffset>
+            <size>0x20</size>
+            <resetValue>0x00000F20</resetValue>
+            <fields>
+              <field>
+                <name>TX_START</name>
+                <description>Set this bit to start sending data for channel0.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_EN</name>
+                <description>Set this bit to enbale receving data for channel0.</description>
+                <bitOffset>1</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_WR_RST</name>
+                <description>Set this bit to reset write ram address for channel0 by receiver access.</description>
+                <bitOffset>2</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_RD_RST</name>
+                <description>Set this bit to reset read ram address for channel0 by transmitter access.</description>
+                <bitOffset>3</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>APB_MEM_RST</name>
+                <description>Set this bit to reset W/R ram address for channel0 by apb fifo access</description>
+                <bitOffset>4</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_OWNER</name>
+                <description>This is the mark of channel0's ram usage right.1'b1：receiver uses the ram  0：transmitter uses the ram</description>
+                <bitOffset>5</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>TX_CONTI_MODE</name>
+                <description>Set this bit to continue sending  from the first data to the last data in channel0 again and again.</description>
+                <bitOffset>6</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_FILTER_EN</name>
+                <description>This is the receive filter enable bit for channel0.</description>
+                <bitOffset>7</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_FILTER_THRES</name>
+                <description>in receive mode  channel0 ignore input pulse when the pulse width is smaller then this value.</description>
+                <bitOffset>8</bitOffset>
+                <bitWidth>8</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>REF_CNT_RST</name>
+                <description>This bit is used to reset divider in channel0.</description>
+                <bitOffset>16</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>REF_ALWAYS_ON</name>
+                <description>This bit is used to select base clock. 1'b1:clk_apb  1'b0:clk_ref</description>
+                <bitOffset>17</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>IDLE_OUT_LV</name>
+                <description>This bit configures the output signal's level for channel0 in IDLE state.</description>
+                <bitOffset>18</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>IDLE_OUT_EN</name>
+                <description>This is the output enable control bit for channel0 in IDLE state.</description>
+                <bitOffset>19</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+            </fields>
+          </register>
+        </cluster>
         <register>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>CH%sSTATUS</name>
+          <name>CHSTATUS[%s]</name>
           <addressOffset>0x60</addressOffset>
           <size>0x20</size>
           <fields>
@@ -17550,7 +17552,7 @@
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>CH%sADDR</name>
+          <name>CHADDR[%s]</name>
           <addressOffset>0x80</addressOffset>
           <size>0x20</size>
           <fields>
@@ -17755,7 +17757,7 @@
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>CH%sCARRIER_DUTY</name>
+          <name>CHCARRIER_DUTY[%s]</name>
           <addressOffset>0xB0</addressOffset>
           <size>0x20</size>
           <resetValue>0x00400040</resetValue>
@@ -17780,7 +17782,7 @@
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>CH%s_TX_LIM</name>
+          <name>CH_TX_LIM[%s]</name>
           <addressOffset>0xD0</addressOffset>
           <size>0x20</size>
           <resetValue>0x00000080</resetValue>

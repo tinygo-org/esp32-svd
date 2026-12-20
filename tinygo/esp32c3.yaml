@@ -39,3 +39,39 @@ SYSTEM:
   _modify:
     CPU_INTR_FROM_CPU%s:
       name: CPU_INTR_FROM_CPU[%s]
+RMT:
+  _modify:
+    CH%sDATA:
+      name: CHDATA[%s]
+    CH%s_TX_CONF0:
+      name: CH_TX_CONF0[%s]
+    CH%s_TX_STATUS:
+      name: CH_TX_STATUS[%s]
+    CH%s_RX_STATUS:
+      name: CH_RX_STATUS[%s]
+      dimIndex: 0-1
+    CH%sCARRIER_DUTY:
+      name: CHCARRIER_DUTY[%s]
+    CH%s_RX_CARRIER_RM:
+      name: CH_RX_CARRIER_RM[%s]
+      dimIndex: 0-1
+    CH%s_TX_LIM:
+      name: CH_TX_LIM[%s]
+    CH%s_RX_LIM:
+      name: CH_RX_LIM[%s]
+      dimIndex: 0-1
+    CH%s_RX_CONF0:
+      dimIndex: 0-1
+    CH%s_RX_CONF1:
+      dimIndex: 0-1
+  # svdtools collects a cluster from single registers, so expand the
+  # interleaved RX CONF0 and CONF1 lists first.
+  _expand_array:
+    CH%s_RX_CONF0: {}
+    CH%s_RX_CONF1: {}
+  _cluster:
+    CH_RX_CONF[%s]:
+      CH*_RX_CONF0:
+        name: CONF0
+      CH*_RX_CONF1:
+        name: CONF1

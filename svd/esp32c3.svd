@@ -14122,7 +14122,7 @@
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-3</dimIndex>
-          <name>CH%sDATA</name>
+          <name>CHDATA[%s]</name>
           <description>RMT_CH%sDATA_REG.</description>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>
@@ -14140,7 +14140,7 @@
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-1</dimIndex>
-          <name>CH%s_TX_CONF0</name>
+          <name>CH_TX_CONF0[%s]</name>
           <description>RMT_CH%sCONF0_REG.</description>
           <addressOffset>0x10</addressOffset>
           <size>0x20</size>
@@ -14253,133 +14253,135 @@
             </field>
           </fields>
         </register>
-        <register>
+        <cluster>
           <dim>2</dim>
           <dimIncrement>0x8</dimIncrement>
-          <dimIndex>2-3</dimIndex>
-          <name>CH%s_RX_CONF0</name>
-          <description>RMT_CH%sCONF0_REG.</description>
+          <dimIndex>0-1</dimIndex>
+          <name>CH_RX_CONF[%s]</name>
+          <description>Cluster CH_RX_CONF[%s], containing CH*_RX_CONF0, CH*_RX_CONF1</description>
           <addressOffset>0x18</addressOffset>
-          <size>0x20</size>
-          <resetValue>0x30FFFF02</resetValue>
-          <fields>
-            <field>
-              <name>DIV_CNT</name>
-              <description>reg_div_cnt_ch2.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>IDLE_THRES</name>
-              <description>reg_idle_thres_ch2.</description>
-              <bitOffset>8</bitOffset>
-              <bitWidth>15</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_SIZE</name>
-              <description>reg_mem_size_ch2.</description>
-              <bitOffset>23</bitOffset>
-              <bitWidth>3</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CARRIER_EN</name>
-              <description>reg_carrier_en_ch2.</description>
-              <bitOffset>28</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>CARRIER_OUT_LV</name>
-              <description>reg_carrier_out_lv_ch2.</description>
-              <bitOffset>29</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-          </fields>
-        </register>
-        <register>
-          <dim>2</dim>
-          <dimIncrement>0x8</dimIncrement>
-          <dimIndex>2-3</dimIndex>
-          <name>CH%s_RX_CONF1</name>
-          <description>RMT_CH2CONF1_REG.</description>
-          <addressOffset>0x1C</addressOffset>
-          <size>0x20</size>
-          <resetValue>0x000001E8</resetValue>
-          <fields>
-            <field>
-              <name>RX_EN</name>
-              <description>reg_rx_en_ch2.</description>
-              <bitOffset>0</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_WR_RST</name>
-              <description>reg_mem_wr_rst_ch2.</description>
-              <bitOffset>1</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-            <field>
-              <name>APB_MEM_RST</name>
-              <description>reg_apb_mem_rst_ch2.</description>
-              <bitOffset>2</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-            <field>
-              <name>MEM_OWNER</name>
-              <description>reg_mem_owner_ch2.</description>
-              <bitOffset>3</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_FILTER_EN</name>
-              <description>reg_rx_filter_en_ch2.</description>
-              <bitOffset>4</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>RX_FILTER_THRES</name>
-              <description>reg_rx_filter_thres_ch2.</description>
-              <bitOffset>5</bitOffset>
-              <bitWidth>8</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>MEM_RX_WRAP_EN</name>
-              <description>reg_mem_rx_wrap_en_ch2.</description>
-              <bitOffset>13</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>read-write</access>
-            </field>
-            <field>
-              <name>AFIFO_RST</name>
-              <description>reg_afifo_rst_ch2.</description>
-              <bitOffset>14</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-            <field>
-              <name>CONF_UPDATE</name>
-              <description>reg_conf_update_ch2.</description>
-              <bitOffset>15</bitOffset>
-              <bitWidth>1</bitWidth>
-              <access>write-only</access>
-            </field>
-          </fields>
-        </register>
+          <register>
+            <name>CONF0</name>
+            <description>RMT_CH0CONF0_REG.</description>
+            <addressOffset>0x0</addressOffset>
+            <size>0x20</size>
+            <resetValue>0x30FFFF02</resetValue>
+            <fields>
+              <field>
+                <name>DIV_CNT</name>
+                <description>reg_div_cnt_ch2.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>8</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>IDLE_THRES</name>
+                <description>reg_idle_thres_ch2.</description>
+                <bitOffset>8</bitOffset>
+                <bitWidth>15</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_SIZE</name>
+                <description>reg_mem_size_ch2.</description>
+                <bitOffset>23</bitOffset>
+                <bitWidth>3</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CARRIER_EN</name>
+                <description>reg_carrier_en_ch2.</description>
+                <bitOffset>28</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>CARRIER_OUT_LV</name>
+                <description>reg_carrier_out_lv_ch2.</description>
+                <bitOffset>29</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+            </fields>
+          </register>
+          <register>
+            <name>CONF1</name>
+            <description>RMT_CH2CONF1_REG.</description>
+            <addressOffset>0x4</addressOffset>
+            <size>0x20</size>
+            <resetValue>0x000001E8</resetValue>
+            <fields>
+              <field>
+                <name>RX_EN</name>
+                <description>reg_rx_en_ch2.</description>
+                <bitOffset>0</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_WR_RST</name>
+                <description>reg_mem_wr_rst_ch2.</description>
+                <bitOffset>1</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+              <field>
+                <name>APB_MEM_RST</name>
+                <description>reg_apb_mem_rst_ch2.</description>
+                <bitOffset>2</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+              <field>
+                <name>MEM_OWNER</name>
+                <description>reg_mem_owner_ch2.</description>
+                <bitOffset>3</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_FILTER_EN</name>
+                <description>reg_rx_filter_en_ch2.</description>
+                <bitOffset>4</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>RX_FILTER_THRES</name>
+                <description>reg_rx_filter_thres_ch2.</description>
+                <bitOffset>5</bitOffset>
+                <bitWidth>8</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>MEM_RX_WRAP_EN</name>
+                <description>reg_mem_rx_wrap_en_ch2.</description>
+                <bitOffset>13</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>read-write</access>
+              </field>
+              <field>
+                <name>AFIFO_RST</name>
+                <description>reg_afifo_rst_ch2.</description>
+                <bitOffset>14</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+              <field>
+                <name>CONF_UPDATE</name>
+                <description>reg_conf_update_ch2.</description>
+                <bitOffset>15</bitOffset>
+                <bitWidth>1</bitWidth>
+                <access>write-only</access>
+              </field>
+            </fields>
+          </register>
+        </cluster>
         <register>
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-1</dimIndex>
-          <name>CH%s_TX_STATUS</name>
+          <name>CH_TX_STATUS[%s]</name>
           <description>RMT_CH%sSTATUS_REG.</description>
           <addressOffset>0x28</addressOffset>
           <size>0x20</size>
@@ -14438,8 +14440,8 @@
         <register>
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
-          <dimIndex>2-3</dimIndex>
-          <name>CH%s_RX_STATUS</name>
+          <dimIndex>0-1</dimIndex>
+          <name>CH_RX_STATUS[%s]</name>
           <description>RMT_CH%sSTATUS_REG.</description>
           <addressOffset>0x30</addressOffset>
           <size>0x20</size>
@@ -14804,7 +14806,7 @@
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-1</dimIndex>
-          <name>CH%sCARRIER_DUTY</name>
+          <name>CHCARRIER_DUTY[%s]</name>
           <description>RMT_CH%sCARRIER_DUTY_REG.</description>
           <addressOffset>0x48</addressOffset>
           <size>0x20</size>
@@ -14829,8 +14831,8 @@
         <register>
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
-          <dimIndex>2-3</dimIndex>
-          <name>CH%s_RX_CARRIER_RM</name>
+          <dimIndex>0-1</dimIndex>
+          <name>CH_RX_CARRIER_RM[%s]</name>
           <description>RMT_CH%s_RX_CARRIER_RM_REG.</description>
           <addressOffset>0x50</addressOffset>
           <size>0x20</size>
@@ -14855,7 +14857,7 @@
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-1</dimIndex>
-          <name>CH%s_TX_LIM</name>
+          <name>CH_TX_LIM[%s]</name>
           <description>RMT_CH%s_TX_LIM_REG.</description>
           <addressOffset>0x58</addressOffset>
           <size>0x20</size>
@@ -14894,8 +14896,8 @@
         <register>
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
-          <dimIndex>2-3</dimIndex>
-          <name>CH%s_RX_LIM</name>
+          <dimIndex>0-1</dimIndex>
+          <name>CH_RX_LIM[%s]</name>
           <description>RMT_CH%s_RX_LIM_REG.</description>
           <addressOffset>0x60</addressOffset>
           <size>0x20</size>

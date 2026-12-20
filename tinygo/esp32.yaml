@@ -21,3 +21,26 @@ SPI0:
   _modify:
     W%s:
       name: W[%s]
+RMT:
+  _modify:
+    CH%sDATA:
+      name: CHDATA[%s]
+    CH%sSTATUS:
+      name: CHSTATUS[%s]
+    CH%sADDR:
+      name: CHADDR[%s]
+    CH%sCARRIER_DUTY:
+      name: CHCARRIER_DUTY[%s]
+    CH%s_TX_LIM:
+      name: CH_TX_LIM[%s]
+  # svdtools collects a cluster from single registers, so expand the
+  # interleaved CONF0 and CONF1 lists first.
+  _expand_array:
+    CH%sCONF0: {}
+    CH%sCONF1: {}
+  _cluster:
+    CHCONF[%s]:
+      CH*CONF0:
+        name: CONF0
+      CH*CONF1:
+        name: CONF1
