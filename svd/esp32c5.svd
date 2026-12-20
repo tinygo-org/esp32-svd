@@ -27040,7 +27040,7 @@ SCL positive edge for a stop condition</description>
         <register>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
-          <name>GPIO%s</name>
+          <name>GPIO[%s]</name>
           <description>LP_IO_MUX Configure Register for pad GPIO%s</description>
           <addressOffset>0x0</addressOffset>
           <size>0x20</size>

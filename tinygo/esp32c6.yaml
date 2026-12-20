@@ -51,6 +51,10 @@ IO_MUX:
   _modify:
     GPIO%s:
       name: GPIO[%s]
+LP_IO:
+  _modify:
+    GPIO%s:
+      name: GPIO[%s]
 PLIC_MX:
   _modify:
     MXINT%s_PRI:

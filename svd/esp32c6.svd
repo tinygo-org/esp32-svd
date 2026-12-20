@@ -27343,7 +27343,7 @@ level.</description>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
           <dimIndex>0-7</dimIndex>
-          <name>GPIO%s</name>
+          <name>GPIO[%s]</name>
           <description>need des</description>
           <addressOffset>0x48</addressOffset>
           <size>0x20</size>

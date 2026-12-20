@@ -29,6 +29,10 @@ IO_MUX:
   _modify:
     GPIO%s:
       name: GPIO[%s]
+LP_IO_MUX:
+  _modify:
+    GPIO%s:
+      name: GPIO[%s]
 SPI1:
   _modify:
     W%s:
